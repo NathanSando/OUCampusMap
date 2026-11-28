@@ -40,6 +40,30 @@ No hosted changes have been applied automatically. Do not disable email confirma
 
 The UI guard protects navigation. The migration protects direct Supabase requests; without applying it, existing public-read database policies remain public. The API separately validates protected report requests. The AI chat endpoint remains intentionally public and rate limited; requiring login there is a separate change.
 
+## App password recovery
+
+Signed-out users can select **Forgot app password?** from sign-in. The flow requests an OU email address, sends a recovery email, verifies its six-digit code in the app, and only then shows the new-password form. New passwords must be at least 12 characters and match the confirmation field. Supabase enforces code validity, expiration, and single use. The UI uses the same email-request message whether or not the account exists.
+
+Recovery uses its own in-memory Supabase client with persistence and automatic refresh disabled. Its session never enters the main AuthProvider or opens the map. Cancelling clears recovery state. Successful password changes clear the recovery client, request global sign-out, and require normal sign-in with the new password. Revoked refresh sessions do not invalidate already-issued access tokens before those tokens expire.
+
+### Local demo
+
+1. Sign out, choose **Forgot app password?**, enter your OU email, and select **Send recovery code**.
+2. On the computer, open Mailpit at `http://127.0.0.1:54324`. Open the newest **OU Campus Map password recovery code** email. Enter its code directly in the app; no browser redirect is needed.
+3. Try an incorrect code first: the new-password fields remain unavailable.
+4. Verify the correct code, enter and confirm a new separate app password, and save.
+5. Return to sign-in. The previous password is rejected; the new one opens the map.
+
+The recovery email template is `supabase/templates/recovery.html`, configured by `[auth.email.template.recovery]` in `supabase/config.toml`. Restart a running local stack with `supabase stop` followed by `supabase start` to load template changes. Normal stopping preserves data; do not reset the database for this feature.
+
+### Hosted setup
+
+In the hosted Supabase Authentication email templates, replace the **Reset password** template with the contents of `supabase/templates/recovery.html`. It must include `{{ .Token }}`, because the app expects a code rather than a recovery link. Configure working SMTP and the same six-digit OTP format. Local configuration does not automatically change hosted settings. No secrets, recovery codes, passwords, or session tokens are stored in profiles or source control.
+
+### Recovery validation
+
+The mobile suite now includes recovery-client and recovery-screen tests for wrong/expired codes, account mismatch, verification requirements, session cleanup, short/mismatched passwords, and successful updates. All 36 mobile tests pass along with lint/type checks. A temporary local Supabase account was also used to verify the real recovery email template, wrong-code rejection, single use, successful password change, rejection of the old password, and acceptance of the new password. That test account was removed afterward; the existing account was preserved.
+
 ## Verification
 
 Run mobile lint/typecheck/tests and API/shared-types tests. Test the SQL migration in a development Supabase project before applying it to a shared environment. A successful mocked test or JavaScript bundle does not prove hosted email delivery or database policies are configured.

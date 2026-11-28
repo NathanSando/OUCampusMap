@@ -109,6 +109,7 @@ function AuthenticatedNavigation() {
         <Stack.Protected guard={!session}>
           <Stack.Screen name="auth/sign-in" options={{ headerShown: false }} />
           <Stack.Screen name="auth/sign-up" options={{ headerShown: false }} />
+          <Stack.Screen name="auth/reset-password" options={{ headerShown: false }} />
         </Stack.Protected>
       </Stack>
     </>

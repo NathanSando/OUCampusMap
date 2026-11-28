@@ -178,6 +178,14 @@ export function AuthForm({ mode }: { mode: Mode }) {
             onPress={submit}
           />
 
+          {mode === 'sign-in' && (
+            <Button
+              label="Forgot app password?"
+              variant="ghost"
+              disabled={busy || !supabase}
+              onPress={() => router.push('/auth/reset-password')}
+            />
+          )}
           <Pressable
             style={styles.switch}
             accessibilityRole="link"
