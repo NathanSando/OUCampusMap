@@ -13,9 +13,10 @@ import { useEffect } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+import { LoadingState } from '@/components/StateView';
 import { colors, fonts } from '@/constants/theme';
 import { useReportsRealtime } from '@/hooks/useReportsRealtime';
-import { AuthProvider } from '@/providers/AuthProvider';
+import { AuthProvider, useAuth } from '@/providers/AuthProvider';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -56,6 +57,24 @@ export default function RootLayout() {
   // Fall back to system fonts rather than blocking if the font bundle fails to load.
   if (!fontsLoaded && !fontError) return null;
 
+  return (
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.background }}>
+      <SafeAreaProvider>
+        <QueryClientProvider client={queryClient}>
+          <AuthProvider>
+            <ThemeProvider value={navTheme}>
+              <StatusBar style="light" />
+              <AuthenticatedNavigation />
+            </ThemeProvider>
+          </AuthProvider>
+        </QueryClientProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
+  );
+}
+
+function AuthenticatedNavigation() {
+  const { session, ready } = useAuth();
   const modalHeader = {
     headerStyle: { backgroundColor: colors.surface },
     headerTintColor: colors.textPrimary,
@@ -63,45 +82,35 @@ export default function RootLayout() {
     headerShadowVisible: false,
   };
 
+  if (!ready) return <LoadingState label="Checking your sign-in..." />;
   return (
-    <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.background }}>
-      <SafeAreaProvider>
-        <QueryClientProvider client={queryClient}>
-          <AuthProvider>
-            <ThemeProvider value={navTheme}>
-              <RealtimeBridge />
-              <StatusBar style="light" />
-              <Stack screenOptions={{ contentStyle: { backgroundColor: colors.background } }}>
-                <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-                <Stack.Screen
-                  name="building/[id]"
-                  options={{ presentation: 'modal', title: 'Building', ...modalHeader }}
-                />
-                <Stack.Screen
-                  name="report/new"
-                  options={{
-                    presentation: 'modal',
-                    title: 'Report campus condition',
-                    ...modalHeader,
-                  }}
-                />
-                <Stack.Screen
-                  name="directions"
-                  options={{ title: 'Walking directions', ...modalHeader }}
-                />
-                <Stack.Screen
-                  name="auth/sign-in"
-                  options={{ presentation: 'modal', title: 'Sign in', ...modalHeader }}
-                />
-                <Stack.Screen
-                  name="auth/sign-up"
-                  options={{ presentation: 'modal', title: 'Create account', ...modalHeader }}
-                />
-              </Stack>
-            </ThemeProvider>
-          </AuthProvider>
-        </QueryClientProvider>
-      </SafeAreaProvider>
-    </GestureHandlerRootView>
+    <>
+      {session && <RealtimeBridge />}
+      <Stack screenOptions={{ contentStyle: { backgroundColor: colors.background } }}>
+        <Stack.Protected guard={!!session}>
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen
+            name="building/[id]"
+            options={{ presentation: 'modal', title: 'Building', ...modalHeader }}
+          />
+          <Stack.Screen
+            name="report/new"
+            options={{
+              presentation: 'modal',
+              title: 'Report campus condition',
+              ...modalHeader,
+            }}
+          />
+          <Stack.Screen
+            name="directions"
+            options={{ title: 'Walking directions', ...modalHeader }}
+          />
+        </Stack.Protected>
+        <Stack.Protected guard={!session}>
+          <Stack.Screen name="auth/sign-in" options={{ headerShown: false }} />
+          <Stack.Screen name="auth/sign-up" options={{ headerShown: false }} />
+        </Stack.Protected>
+      </Stack>
+    </>
   );
 }

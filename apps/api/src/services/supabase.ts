@@ -1,3 +1,4 @@
+import { isVerifiedOuUser } from '@ou-campus-map/shared-types';
 import type { Report, VoteResponse } from '@ou-campus-map/shared-types';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import type { AuthVerifier, NewReport, ReportStore } from './types';
@@ -12,8 +13,8 @@ export function supabaseAuthVerifier(client: SupabaseClient): AuthVerifier {
   return {
     async verifyToken(token) {
       const { data, error } = await client.auth.getUser(token);
-      if (error || !data.user) return null;
-      return { id: data.user.id };
+      if (error || !isVerifiedOuUser(data.user)) return null;
+      return { id: data.user!.id };
     },
   };
 }
