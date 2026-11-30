@@ -23,8 +23,12 @@ export default function TabLayout() {
         name="index"
         options={{
           title: 'Map',
-          tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="compass-outline" size={26} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <MaterialCommunityIcons
+              name="compass-outline"
+              size={26}
+              color={focused ? colors.crimsonBright : colors.textSecondary}
+            />
           ),
         }}
       />
@@ -32,8 +36,12 @@ export default function TabLayout() {
         name="reports"
         options={{
           title: 'Reports',
-          tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="alert-outline" size={26} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <MaterialCommunityIcons
+              name="alert-outline"
+              size={26}
+              color={focused ? colors.crimsonBright : colors.textSecondary}
+            />
           ),
         }}
       />
@@ -41,8 +49,12 @@ export default function TabLayout() {
         name="assistant"
         options={{
           title: 'AI Guide',
-          tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="creation-outline" size={26} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <MaterialCommunityIcons
+              name="creation-outline"
+              size={26}
+              color={focused ? colors.crimsonBright : colors.textSecondary}
+            />
           ),
         }}
       />
@@ -50,8 +62,12 @@ export default function TabLayout() {
         name="profile"
         options={{
           title: 'Profile',
-          tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="account-circle-outline" size={26} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <MaterialCommunityIcons
+              name="account-circle-outline"
+              size={26}
+              color={focused ? colors.crimsonBright : colors.textSecondary}
+            />
           ),
         }}
       />

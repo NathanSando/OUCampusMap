@@ -22,6 +22,7 @@
     "db:stop": "supabase stop"
   },
   "devDependencies": {
+    "expo-router": "~58.0.33",
     "prettier": "^3.6.0",
     "supabase": "^2.40.0"
   },
@@ -29,7 +30,9 @@
     "node": ">=20"
   },
   "overrides": {
-    "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.0"
   }
 }

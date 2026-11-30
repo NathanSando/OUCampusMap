@@ -74,7 +74,9 @@ export default function ReportsScreen() {
           refreshControl={
             <RefreshControl
               refreshing={reports.isRefetching}
-              onRefresh={() => reports.refetch()}
+              onRefresh={async () => {
+                await reports.refetch();
+              }}
               tintColor={colors.crimsonBright}
             />
           }
