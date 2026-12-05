@@ -1,60 +1,74 @@
 # Tyler — CWE-862: Missing Authorization
 
-**CWE:** [CWE-862, Missing Authorization](https://cwe.mitre.org/data/definitions/862.html)
+Link: <https://cwe.mitre.org/data/definitions/862.html>
 
-## What it is
+## The problem
 
-The product does not check whether an actor is _allowed_ to access a resource or perform an
-action. Authentication answers "who are you?"; authorization answers "are you allowed to do
-_this_ to _that_?". An app can verify identity perfectly and still be vulnerable if it skips the
-second question. MITRE's own example is a messaging app that signs users in but never checks that
-the requested message is addressed to them.
+The app checks **who** you are, but not **whether you're allowed** to do something.
 
-**Mitigations (MITRE):** enforce roles at clear boundaries, tie checks to business logic
-(ownership, not just login), enforce on the server for every request, use one central mechanism
-instead of ad hoc checks, and default to deny.
+- **Authentication:** "Are you signed in?"
+- **Authorization:** "Is this _your_ report to delete?"
 
-## Where it applies in the OU Campus Map
+If the second check is missing, any signed-in user can change or delete other people's data.
 
-The Node API writes to Supabase with the **service role key**, which bypasses Row Level Security.
-That makes the API's own checks the only thing standing between a signed-in user and another
-user's data, so a missed check is a real hole.
+## Where it showed up in our project
 
-| Gap                                                                                                                                                   | Fix                                                                                                                                                                                            |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The delete ownership check was written inline in one handler, and routes used `req.user!`. A new route could forget the check and nothing would fail. | Central policy in [`apps/api/src/authz/policy.ts`](../../apps/api/src/authz/policy.ts): `assertSignedIn` and `assertCanDeleteReport`. All three report handlers call it.                       |
-| The ownership check and the delete were separate queries, and the `UPDATE` filtered only by report id.                                                | `softDelete(reportId, userId)` in [`apps/api/src/services/supabase.ts`](../../apps/api/src/services/supabase.ts) also filters on `user_id`, so the write itself enforces ownership.            |
-| RLS let any signed-in user insert into `report_votes` directly with `supabase-js`, skipping the API's vote rate limit and the active/unexpired check. | New migration [`20261205000001_lock_down_report_votes.sql`](../../supabase/migrations/20261205000001_lock_down_report_votes.sql) drops that policy and revokes client writes on votes/reports. |
-| Denied requests left no trace.                                                                                                                        | Every denial goes through one `deny()` helper that logs `[authz] denied <action>` with code, user id and resource id (never tokens).                                                           |
-| No tests covered the authorization rules.                                                                                                             | [`apps/api/test/authz.test.ts`](../../apps/api/test/authz.test.ts): anonymous → 401, forged token → 401, non-owner delete → 403 and report untouched, vote identity comes from the token, etc. |
+Our API writes to the database with an admin key that skips the database's own security rules.
+So the API's checks are the **only** thing protecting user data. We found four weak spots:
+
+1. **The ownership check was copy-paste style.** Only the delete route checked ownership, and a
+   new route could easily forget to.
+2. **Delete trusted an earlier check.** The database update itself didn't confirm the user owned
+   the report.
+3. **Votes could skip the API.** A signed-in user could write votes straight to the database,
+   getting around the vote limit and the "report is still active" check.
+4. **No tests and no logging** for blocked requests.
+
+## How we fixed it
+
+| Problem                | Fix                                                                                                                                                  |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Scattered checks       | One shared file, [`policy.ts`](../../apps/api/src/authz/policy.ts), that every report route calls. Denied by default.                                |
+| Delete trusted a check | The database update now only changes the row if the user owns it ([`supabase.ts`](../../apps/api/src/services/supabase.ts)).                         |
+| Votes skipped the API  | New migration blocks direct database writes to votes and reports ([migration](../../supabase/migrations/20261205000001_lock_down_report_votes.sql)). |
+| No tests or logging    | 11 new tests in [`authz.test.ts`](../../apps/api/test/authz.test.ts). Blocked requests are logged (never with tokens).                               |
+
+**What users see now:**
+
+| Situation                           | Result             |
+| ----------------------------------- | ------------------ |
+| Not signed in, tries to vote/delete | `401 Unauthorized` |
+| Deletes someone else's report       | `403 Forbidden`    |
+| Report missing or already removed   | `404 Not Found`    |
+| Deletes their own report            | `204` (success)    |
 
 ## The AI campus assistant
 
-I checked the assistant path end to end for CWE-862 problems:
+We checked it and it's in good shape:
 
-- **`POST /api/assistant/chat`** is intentionally usable signed out (design doc). It only reads
-  public campus data, so there is nothing to authorize per user.
-- **The AI service** (`apps/ai-service`) accepts requests only from the Node API, using the
-  `X-Service-Secret` header, and fails closed if the secret is not set. It reads through the
-  public `v_*` views, and `v_active_reports` already filters out removed and expired reports, so
-  the assistant cannot reveal anything a signed-out user couldn't already see. Reporter user ids
-  are not passed to the model.
-- **One real bug fixed:** the secret check called `hmac.compare_digest` on `str` values, which
-  raises `TypeError` on a non-ASCII header and returned **500 instead of 401**. It now compares
-  bytes ([`apps/ai-service/app/main.py`](../../apps/ai-service/app/main.py)), with a test in
-  `apps/ai-service/tests/test_main.py`.
+- It's meant to work without signing in, and it only reads public campus data.
+- Only our API can call the AI service (it needs a shared secret).
+- **One bug fixed:** a weird secret value crashed the check with a `500` error instead of
+  rejecting it with `401`. Now it returns `401` ([`main.py`](../../apps/ai-service/app/main.py)).
 
-## Standalone example
+## Simple example
 
-[`cwe862_example.py`](cwe862_example.py) shows the weakness and the fix in a few lines: a
-`delete_report` that only checks someone is signed in, next to one that looks up the owner on the
-server and denies by default. Run it with `python CWE/tyler/cwe862_example.py`.
+[`cwe862_example.py`](cwe862_example.py) shows the idea in a few lines:
 
-## Open questions for the team
+```python
+def delete_report(current_user, report_id):
+    owner = get_report_owner(report_id)  # looked up on the server, not from the request
+    if current_user is None or owner is None or current_user != owner:
+        print("Access denied.")  # default deny
+        return False
+    ...
+```
 
-1. **Can an author vote on their own report?** Currently yes. That is a business rule, not a
-   CWE-862 bug, so it is unchanged.
-2. **`v_active_reports` exposes `user_id` publicly**, including to signed-out users. That is a
-   privacy question rather than missing authorization; flagged, not changed.
-3. **The new migration has to be applied to the hosted Supabase project** (`supabase db push`) by
-   someone with access. It has not been run against a database yet.
+Run it: `python CWE/tyler/cwe862_example.py`
+
+## Still to do
+
+- Someone with access to our hosted Supabase project needs to apply the new migration
+  (`supabase db push`).
+- Team questions (not security bugs): should authors be able to vote on their own reports? Should
+  reporter IDs be publicly visible?
