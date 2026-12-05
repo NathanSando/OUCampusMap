@@ -1,12 +1,29 @@
-"""Nathan's authentication component tests, using the real TypeScript test suites.
+# Nathan's authentication tests: login, signup, saved sessions, logout, and recovery.
+#
+# SETUP (from the repository root):
+#   Install Node.js and Python, then install the project dependencies once:
+#   npm ci
+#
+# RUN ONLY THESE TESTS:
+#   python -m unittest discover -s test -p test_authentication.py -v
+#
+# RUN ALL ROOT-FOLDER TESTS:
+#   python -m unittest discover -s test -v
+#
+# This Python runner uses only the standard library and invokes the real mobile
+# Jest suites once per run. It does not recreate authentication logic in Python.
+# Node.js and the installed mobile test dependencies are required. Supabase is
+# mocked: Docker, real accounts, passwords, and API keys are not needed.
+# Failed/skipped suites, missing prerequisites, and runner errors fail the tests.
+#
+# The four suites listed in SUITES below cover OU email/account checks,
+# confirmation, successful/rejected login, session validation, logout, invalid or
+# expired recovery codes, password updates, and recovery-session cleanup.
+# They also run with the normal mobile command: npm test --workspace apps/mobile
+#
+# Only the old root test_mapDisplay.py example was removed. The working map
+# component and mobile geography tests remain unchanged.
 
-Install project dependencies with npm ci, then run from the repository root:
-    python -m unittest discover -s test -p test_authentication.py -v
-
-This standard-library runner invokes Jest once for the existing application tests.
-Supabase is mocked by those tests: no Docker, real accounts, passwords, or keys are
-needed. The Python file does not implement a second version of authentication.
-"""
 
 import json
 import os
