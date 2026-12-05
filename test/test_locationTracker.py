@@ -3,7 +3,7 @@ Unit tests for the locationTracker feature (Campus Map).
 
 Run from the repository root:
     pip install pytest
-    pytest test/test_location_tracker.py -v
+    pytest test/test_locationTracker.py -v
 
 ASSUMED INTERFACE -- adjust the import and method names below to match
 the real locationTracker code if they differ:

@@ -1,6 +1,6 @@
 import unittest
 
-# ---------- Pin validation rules under test (self-contained) ----------
+# ---------- maintenanceReportGenerator: pin validation rules under test (self-contained) ----------
 MAP_MIN = 0
 MAP_MAX = 100  # the map is a 0-100 grid on both the X and Y axes
 
@@ -42,7 +42,7 @@ def validate_deletePin(pin_id):
     return False
 
 
-class TestMaintenancePinDrop(unittest.TestCase):
+class TestMaintenanceReportGenerator(unittest.TestCase):
 
     # ---------- Unit 1: Correct ----------
     def test_valid_pin_creation(self):

@@ -20,7 +20,8 @@ import { Button } from '@/components/Button';
 import { Chip } from '@/components/Chip';
 import { DemoBanner } from '@/components/DemoBanner';
 import { IconButton } from '@/components/IconButton';
-import { CampusMap } from '@/components/map/CampusMap';
+import { AccessibilityFilter } from '@/teamComponents/AccessibilityFilter';
+import { MapDisplay } from '@/teamComponents/MapDisplay';
 import { PlaceMarker } from '@/components/map/PlaceMarker';
 import { PeekSheet, type StatTile } from '@/components/PeekSheet';
 import {
@@ -39,7 +40,7 @@ import {
   usePrinters,
 } from '@/hooks/useCampusData';
 import { useLayerPrefs } from '@/hooks/useLayerPrefs';
-import { useUserLocation } from '@/hooks/useUserLocation';
+import { useLocationTracker } from '@/teamComponents/useLocationTracker';
 import {
   distanceMeters,
   estimateWalkSeconds,
@@ -56,15 +57,15 @@ type Selection =
   | { type: 'accessibility'; item: AccessibilityFeature }
   | { type: 'report'; item: Report };
 
-// Printers and building-wide accessibility features sit on their building's centroid.
-// Nudge them visually (data stays exact) so they don't hide under the building dot.
-const NUDGE = { printer: [0.00009, 0.00009], accessibility: [-0.00009, 0.00009] } as const;
+// Printers sit on their building's centroid. Nudge them visually (data stays exact) so they
+// don't hide under the building dot. (Accessibility features nudge in AccessibilityFilter.)
+const NUDGE = { printer: [0.00009, 0.00009] } as const;
 
 export default function MapScreen() {
   const mapRef = useRef<MapView>(null);
   const params = useLocalSearchParams<{ focusType?: string; focusId?: string; t?: string }>();
   const { layers, toggle } = useLayerPrefs();
-  const { location, permission, refresh } = useUserLocation();
+  const { location, permission, refresh } = useLocationTracker();
 
   const buildings = useBuildings();
   const dining = useDining();
@@ -137,7 +138,7 @@ export default function MapScreen() {
 
   return (
     <View style={styles.screen}>
-      <CampusMap
+      <MapDisplay
         ref={mapRef}
         showsUserLocation={permission === 'granted'}
         onPress={() => {
@@ -187,25 +188,13 @@ export default function MapScreen() {
               onPress={() => select({ type: 'printer', item: p })}
             />
           ))}
-        {layers.accessibility &&
-          accessibility.data?.map((a) => {
-            const at = a.lat != null && a.lng != null ? a : buildingsById.get(a.building_id);
-            if (!at || at.lat == null || at.lng == null) return null;
-            const nudge = a.lat == null ? NUDGE.accessibility : [0, 0];
-            return (
-              <PlaceMarker
-                key={a.id}
-                id={a.id}
-                lat={at.lat + nudge[0]!}
-                lng={at.lng + nudge[1]!}
-                color={LAYER_META.accessibility.color}
-                icon={ACCESSIBILITY_FEATURE_META[a.feature_type].icon}
-                title={ACCESSIBILITY_FEATURE_META[a.feature_type].label}
-                selected={selection?.type === 'accessibility' && selection.item.id === a.id}
-                onPress={() => select({ type: 'accessibility', item: a })}
-              />
-            );
-          })}
+        <AccessibilityFilter
+          features={accessibility.data}
+          buildingsById={buildingsById}
+          visible={layers.accessibility}
+          selectedId={selection?.type === 'accessibility' ? selection.item.id : null}
+          onSelect={(a) => select({ type: 'accessibility', item: a })}
+        />
         {layers.reports &&
           reports.data?.map((r) => (
             <PlaceMarker
@@ -220,7 +209,7 @@ export default function MapScreen() {
               onPress={() => select({ type: 'report', item: r })}
             />
           ))}
-      </CampusMap>
+      </MapDisplay>
 
       {/* Top overlay: header, search, layer chips */}
       <SafeAreaView edges={['top']} style={styles.top} pointerEvents="box-none">
