@@ -80,6 +80,26 @@ describe('AccessibilityFilter', () => {
     expect(screen.queryByLabelText('Elevator')).toBeNull();
   });
 
+  it('ignores features with unsupported feature types', async () => {
+    const invalidFeature = feature({
+      id: 'invalid',
+      feature_type: 'not_a_feature' as AccessibilityFeature['feature_type'],
+    });
+
+    await render(
+      <AccessibilityFilter
+        features={[...FEATURES, invalidFeature]}
+        buildingsById={buildingsById}
+        visible
+        selectedId={null}
+        onSelect={() => {}}
+      />,
+    );
+
+    expect(screen.queryByLabelText('not_a_feature')).toBeNull();
+    expect(screen.getByLabelText('Ramp')).toBeTruthy();
+  });
+
   it('marks the selected feature and reports presses', async () => {
     const onSelect = jest.fn();
     await render(
