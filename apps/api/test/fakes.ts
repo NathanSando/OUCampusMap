@@ -48,9 +48,11 @@ export class FakeReportStore implements ReportStore {
     return r ? { userId: r.user_id, status: r.status } : null;
   }
 
-  async softDelete(reportId: string) {
+  async softDelete(reportId: string, userId: string) {
     const r = this.reports.get(reportId);
-    if (r) r.status = 'removed';
+    if (!r || r.user_id !== userId) return false;
+    r.status = 'removed';
+    return true;
   }
 
   async nearestBuildingId() {

@@ -67,12 +67,16 @@ export function supabaseReportStore(client: SupabaseClient): ReportStore {
       return data ? { userId: data.user_id, status: data.status } : null;
     },
 
-    async softDelete(reportId) {
-      const { error } = await client
+    async softDelete(reportId, userId) {
+      // Filtering on user_id makes the write itself enforce ownership (CWE-862 defense in depth).
+      const { data, error } = await client
         .from('reports')
         .update({ status: 'removed' })
-        .eq('id', reportId);
+        .eq('id', reportId)
+        .eq('user_id', userId)
+        .select('id');
       if (error) throw error;
+      return (data?.length ?? 0) > 0;
     },
 
     async nearestBuildingId({ lat, lng }, maxMeters) {
