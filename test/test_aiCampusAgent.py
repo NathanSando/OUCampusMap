@@ -2,7 +2,7 @@ import json
 import re
 import unittest
 
-# ---------- Campus agent under test (self-contained) ----------
+# ---------- aiCampusAgent under test (self-contained) ----------
 # Mirrors the behavior of apps/ai-service: auth, request validation, retrieval, grounded
 # prompt assembly, history truncation, place extraction and report classification.
 MAX_MESSAGE_CHARS = 1000
@@ -19,7 +19,7 @@ CHAT_SYSTEM_PROMPT = (
 )
 
 
-class CampusAgent:
+class AiCampusAgent:
     def __init__(self, buildings, printers, llm, secret):
         self.buildings = buildings
         self.printers = printers
@@ -115,11 +115,11 @@ BUILDINGS = [
 PRINTERS = [{"label": "Copeland Hall"}]
 
 
-class TestAICampusAgent(unittest.TestCase):
+class TestAiCampusAgent(unittest.TestCase):
 
     def setUp(self):
         self.llm = FakeLLM("The nearest WEPA kiosk to Gaylord Hall is in Copeland Hall.")
-        self.agent = CampusAgent(BUILDINGS, PRINTERS, self.llm, SECRET)
+        self.agent = AiCampusAgent(BUILDINGS, PRINTERS, self.llm, SECRET)
 
     # ---------- Correct ----------
     def test_chat_returns_reply_and_referenced_places(self):
