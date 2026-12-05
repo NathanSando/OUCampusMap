@@ -6,7 +6,7 @@ import {
   type ReportCategory,
 } from '@ou-campus-map/shared-types';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { Redirect, router } from 'expo-router';
+import { router } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Alert,
@@ -25,38 +25,21 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { MapDisplay } from '@/teamComponents/MapDisplay';
-import { EmptyState, LoadingState } from '@/components/StateView';
 import { REPORT_CATEGORY_LIST, REPORT_CATEGORY_META, formatTtl } from '@/constants/categories';
 import { colors, fonts, radius, space } from '@/constants/theme';
 import { queryKeys, useBuildings } from '@/hooks/useCampusData';
 import { useLocationTracker } from '@/teamComponents/useLocationTracker';
 import { api } from '@/lib/api';
 import { distanceMeters } from '@/lib/geo';
-import { useAuth } from '@/providers/AuthProvider';
 
 const NEAREST_BUILDING_MAX_M = 150; // matches the API's association radius
 
-/** maintenanceReportGenerator: drops a pin for a campus issue and files a report (sign-in required). */
+/**
+ * Report form for the authenticated app. The root Stack.Protected guard handles
+ * sign-in; the API independently validates the session before writing a report.
+ * Do not ask an already signed-in user to pass a second screen-level login gate.
+ */
 export function MaintenanceReportGenerator() {
-  const { session, ready, available } = useAuth();
-
-  if (!available) {
-    return (
-      <EmptyState
-        icon="account-lock-outline"
-        title="Reporting needs an account"
-        body="This build isn't connected to Supabase, so accounts and reports are unavailable. See the README to configure it."
-      />
-    );
-  }
-  if (!ready) return <LoadingState />;
-  // Requires sign-in; come back here afterwards (design doc §9.2).
-  if (!session)
-    return <Redirect href={{ pathname: '/auth/sign-in', params: { redirect: '/report/new' } }} />;
-  return <ReportForm />;
-}
-
-function ReportForm() {
   const queryClient = useQueryClient();
   const mapRef = useRef<MapView>(null);
   const { location } = useLocationTracker({ request: true });

@@ -6,6 +6,7 @@ import {
   fetchBuildings,
   fetchDining,
   fetchPrinters,
+  fetchStudySpaces,
 } from '@/lib/data';
 
 // Reference data changes rarely — cache for 10 minutes.
@@ -16,6 +17,7 @@ export const queryKeys = {
   dining: ['dining'] as const,
   printers: ['printers'] as const,
   accessibility: ['accessibility'] as const,
+  studySpaces: ['studySpaces'] as const,
   reports: ['reports', 'active'] as const,
 };
 
@@ -27,6 +29,9 @@ export const usePrinters = () =>
   useQuery({ queryKey: queryKeys.printers, queryFn: fetchPrinters, ...REFERENCE });
 export const useAccessibility = () =>
   useQuery({ queryKey: queryKeys.accessibility, queryFn: fetchAccessibility, ...REFERENCE });
+
+export const useStudySpaces = () =>
+  useQuery({ queryKey: queryKeys.studySpaces, queryFn: fetchStudySpaces, ...REFERENCE });
 
 /** Kept fresh by Realtime (useReportsRealtime); the interval is a backstop for expiry. */
 export const useActiveReports = () =>

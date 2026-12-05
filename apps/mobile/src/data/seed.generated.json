@@ -52,7 +52,7 @@
   {
    "id": "3c7bf15d-2bb0-5c39-871f-8ddb70011dac",
    "name": "Adams Hall",
-   "abbreviation": null,
+   "abbreviation": "AH",
    "aliases": [],
    "description": "Part of the Price College of Business.",
    "address": null,
@@ -246,7 +246,7 @@
   {
    "id": "53359cdf-4f55-5dd7-a0af-64a48944bd9d",
    "name": "Felgar Hall",
-   "abbreviation": null,
+   "abbreviation": "FH",
    "aliases": [
     "Felgar"
    ],
@@ -439,7 +439,7 @@
   {
    "id": "9d4ab276-752f-5343-9a0f-0f7e81f73cb7",
    "name": "Nielsen Hall",
-   "abbreviation": null,
+   "abbreviation": "NH",
    "aliases": [],
    "description": null,
    "address": "440 West Brooks Street",
@@ -463,7 +463,7 @@
   {
    "id": "50175463-eead-5e06-88e7-36cdec60ceec",
    "name": "Kaufman Hall",
-   "abbreviation": null,
+   "abbreviation": "KH",
    "aliases": [],
    "description": null,
    "address": "780 Van Vleet Oval",
@@ -511,7 +511,7 @@
   {
    "id": "d056ef5d-92fd-5017-afec-2a4fc5a195dd",
    "name": "Dale Hall",
-   "abbreviation": null,
+   "abbreviation": "DAH",
    "aliases": [
     "Dale"
    ],
@@ -568,10 +568,9 @@
   {
    "id": "cdc5541c-2a4f-5059-a44c-a0164ce1de6b",
    "name": "George Lynn Cross Hall",
-   "abbreviation": null,
+   "abbreviation": "GLCH",
    "aliases": [
-    "Cross Hall",
-    "GLCH"
+    "Cross Hall"
    ],
    "description": null,
    "address": "1140 Asp Avenue",
@@ -583,7 +582,7 @@
   {
    "id": "4c0a07b5-84e0-5cfc-b87b-a09d1e620201",
    "name": "Richards Hall",
-   "abbreviation": null,
+   "abbreviation": "RH",
    "aliases": [],
    "description": null,
    "address": "1100 Asp Avenue",
@@ -1236,6 +1235,66 @@
    "lng": -97.436864,
    "hours": null,
    "image_url": null
+  },
+  {
+   "id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "name": "Holmberg Hall",
+   "abbreviation": null,
+   "aliases": [
+    "Holmberg",
+    "Holmberg auditorium"
+   ],
+   "description": "Historic music building with a concert auditorium, joined to Catlett Music Center.",
+   "address": null,
+   "lat": 35.20995,
+   "lng": -97.4475,
+   "hours": null,
+   "image_url": null
+  },
+  {
+   "id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "name": "Monnet Hall",
+   "abbreviation": null,
+   "aliases": [
+    "Monnet",
+    "Western History Collections"
+   ],
+   "description": "Former law building on the North Oval; home of the Western History Collections.",
+   "address": null,
+   "lat": 35.2093,
+   "lng": -97.4455,
+   "hours": null,
+   "image_url": null
+  },
+  {
+   "id": "0e915476-7123-5bb5-bf57-0bdaf66ec125",
+   "name": "Zarrow Hall",
+   "abbreviation": null,
+   "aliases": [
+    "Zarrow",
+    "School of Social Work"
+   ],
+   "description": "Anne and Henry Zarrow School of Social Work.",
+   "address": null,
+   "lat": 35.2068,
+   "lng": -97.4483,
+   "hours": null,
+   "image_url": null
+  },
+  {
+   "id": "314f8ada-6c3c-5fa1-a2e5-0de01330ae3e",
+   "name": "Cross Village",
+   "abbreviation": null,
+   "aliases": [
+    "Cross",
+    "Cross apartments"
+   ],
+   "description": "Student apartments south of Lindsey Street with ground-floor restaurants.",
+   "address": null,
+   "lat": 35.199,
+   "lng": -97.4438,
+   "hours": null,
+   "image_url": null
   }
  ],
  "dining": [
@@ -1460,7 +1519,7 @@
   {
    "id": "2fb6bea6-6ff9-53fa-a114-03d0f34d37f0",
    "name": "The Hive",
-   "building_id": null,
+   "building_id": "314f8ada-6c3c-5fa1-a2e5-0de01330ae3e",
    "lat": 35.198735,
    "lng": -97.44384,
    "hours": {
@@ -1479,7 +1538,7 @@
   {
    "id": "d0e9a043-c358-5312-ae46-0020e5e06faf",
    "name": "Basic Knead",
-   "building_id": null,
+   "building_id": "314f8ada-6c3c-5fa1-a2e5-0de01330ae3e",
    "lat": 35.198736,
    "lng": -97.44395,
    "hours": {
@@ -1498,7 +1557,7 @@
   {
    "id": "b0d00cb5-3234-58a1-a9df-199bccfc7d13",
    "name": "Credo Kitchen",
-   "building_id": null,
+   "building_id": "314f8ada-6c3c-5fa1-a2e5-0de01330ae3e",
    "lat": 35.19932,
    "lng": -97.443945,
    "hours": {
@@ -1889,8 +1948,2155 @@
    "lat": 35.198056,
    "lng": -97.445603,
    "notes": null
+  },
+  {
+   "id": "9dd58521-00e7-5298-974c-d38c67717448",
+   "label": "Cross Village — Building B",
+   "building_id": "314f8ada-6c3c-5fa1-a2e5-0de01330ae3e",
+   "floor_note": "Lobby",
+   "lat": 35.199,
+   "lng": -97.4438,
+   "notes": null
   }
  ],
- "accessibility": [],
- "studySpaces": []
+ "accessibility": [
+  {
+   "id": "9653f6df-1d35-5f16-b029-418a745d5b9e",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Bizzell Memorial Library.",
+   "floor": "1",
+   "lat": 35.208047,
+   "lng": -97.445696,
+   "verified_at": null
+  },
+  {
+   "id": "b13c347a-164a-57de-a8c6-c8c2c27b3ff9",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.208047,
+   "lng": -97.445696,
+   "verified_at": null
+  },
+  {
+   "id": "4e5f92f9-89e4-57f2-ab56-9ff3e265c81a",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.208047,
+   "lng": -97.445894,
+   "verified_at": null
+  },
+  {
+   "id": "4055f6d4-e917-59ff-9884-71a40d816ba0",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.208047,
+   "lng": -97.445894,
+   "verified_at": null
+  },
+  {
+   "id": "2fb716c6-9f92-5de3-8a0e-921f28d0aa62",
+   "building_id": "88dce130-dc4e-5c16-9d1d-b1a81abcaa83",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Evans Hall.",
+   "floor": "1",
+   "lat": 35.208509,
+   "lng": -97.445891,
+   "verified_at": null
+  },
+  {
+   "id": "e4bba552-7fd2-566f-8f34-2fb0fb141844",
+   "building_id": "88dce130-dc4e-5c16-9d1d-b1a81abcaa83",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.208509,
+   "lng": -97.445891,
+   "verified_at": null
+  },
+  {
+   "id": "9457883c-817e-55cd-bf86-6b1a7b87df67",
+   "building_id": "88dce130-dc4e-5c16-9d1d-b1a81abcaa83",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.208509,
+   "lng": -97.445693,
+   "verified_at": null
+  },
+  {
+   "id": "f6b034c9-0ec0-52c3-959c-69ff15f52f24",
+   "building_id": "88dce130-dc4e-5c16-9d1d-b1a81abcaa83",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.208509,
+   "lng": -97.445693,
+   "verified_at": null
+  },
+  {
+   "id": "549b9ebd-b76b-5488-ab31-c049ea18cb36",
+   "building_id": "88dce130-dc4e-5c16-9d1d-b1a81abcaa83",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the east entrance.",
+   "floor": "1",
+   "lat": 35.208509,
+   "lng": -97.445473,
+   "verified_at": null
+  },
+  {
+   "id": "68cf4165-1a2d-5fb2-b635-0c4ec72b0bcb",
+   "building_id": "88dce130-dc4e-5c16-9d1d-b1a81abcaa83",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.208509,
+   "lng": -97.445693,
+   "verified_at": null
+  },
+  {
+   "id": "e0ae0b24-4b8c-5621-bbb1-e414a8ea94f5",
+   "building_id": "a636c12e-827b-553c-81cd-530c5a8059df",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Oklahoma Memorial Union.",
+   "floor": "1",
+   "lat": 35.209487,
+   "lng": -97.444335,
+   "verified_at": null
+  },
+  {
+   "id": "a4eca745-074b-5c51-bf55-2d672a9f30ee",
+   "building_id": "a636c12e-827b-553c-81cd-530c5a8059df",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.209487,
+   "lng": -97.444335,
+   "verified_at": null
+  },
+  {
+   "id": "5c590e90-16e9-5393-a710-ba6e41fd2710",
+   "building_id": "a636c12e-827b-553c-81cd-530c5a8059df",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.209325,
+   "lng": -97.444335,
+   "verified_at": null
+  },
+  {
+   "id": "6e59d1ce-276c-520f-bb27-743e931ac471",
+   "building_id": "a636c12e-827b-553c-81cd-530c5a8059df",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.209325,
+   "lng": -97.444335,
+   "verified_at": null
+  },
+  {
+   "id": "baa8ba99-4d55-5020-a93c-e92cc381d9a5",
+   "building_id": "a636c12e-827b-553c-81cd-530c5a8059df",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the south entrance.",
+   "floor": "1",
+   "lat": 35.209145,
+   "lng": -97.444335,
+   "verified_at": null
+  },
+  {
+   "id": "6a83c3f7-5a90-5482-8119-3ba0bd99e092",
+   "building_id": "3c7bf15d-2bb0-5c39-871f-8ddb70011dac",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Adams Hall.",
+   "floor": "1",
+   "lat": 35.207791,
+   "lng": -97.444403,
+   "verified_at": null
+  },
+  {
+   "id": "03550483-f314-56dc-8b23-35a114167b3e",
+   "building_id": "3c7bf15d-2bb0-5c39-871f-8ddb70011dac",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.207791,
+   "lng": -97.444403,
+   "verified_at": null
+  },
+  {
+   "id": "f63a4c71-2cbc-5ff9-827f-4ce8d52e742c",
+   "building_id": "3c7bf15d-2bb0-5c39-871f-8ddb70011dac",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.207953,
+   "lng": -97.444403,
+   "verified_at": null
+  },
+  {
+   "id": "df3ee3ce-6529-5459-9d6b-3c34d34afde5",
+   "building_id": "3c7bf15d-2bb0-5c39-871f-8ddb70011dac",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.207953,
+   "lng": -97.444403,
+   "verified_at": null
+  },
+  {
+   "id": "1bd2d5e6-dd0f-5b4d-9714-c79ca2de38d9",
+   "building_id": "3c7bf15d-2bb0-5c39-871f-8ddb70011dac",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.207953,
+   "lng": -97.444403,
+   "verified_at": null
+  },
+  {
+   "id": "22ee7062-68d6-5953-89d2-8aa2bfd24837",
+   "building_id": "fce41963-caad-5fbd-b43c-ec8d9e66f18b",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Price Hall.",
+   "floor": "1",
+   "lat": 35.207936,
+   "lng": -97.443996,
+   "verified_at": null
+  },
+  {
+   "id": "b4923eeb-17d0-5f74-beff-27c851483c57",
+   "building_id": "fce41963-caad-5fbd-b43c-ec8d9e66f18b",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.207936,
+   "lng": -97.443996,
+   "verified_at": null
+  },
+  {
+   "id": "760a0feb-2758-50ca-aefa-4e15bde88014",
+   "building_id": "fce41963-caad-5fbd-b43c-ec8d9e66f18b",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.207936,
+   "lng": -97.443798,
+   "verified_at": null
+  },
+  {
+   "id": "063f4ad9-c76f-5fe4-836d-e4a13aa48024",
+   "building_id": "fce41963-caad-5fbd-b43c-ec8d9e66f18b",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.207936,
+   "lng": -97.443798,
+   "verified_at": null
+  },
+  {
+   "id": "80d3c6de-e9db-5523-b7af-1b9302445e95",
+   "building_id": "fce41963-caad-5fbd-b43c-ec8d9e66f18b",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the north entrance.",
+   "floor": "1",
+   "lat": 35.208116,
+   "lng": -97.443798,
+   "verified_at": null
+  },
+  {
+   "id": "342b35a4-e001-549e-9cee-e3622b91a8a8",
+   "building_id": "76b7c050-8be1-5ab5-a639-91cff4b750fd",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Buchanan Hall.",
+   "floor": "1",
+   "lat": 35.208663,
+   "lng": -97.444481,
+   "verified_at": null
+  },
+  {
+   "id": "ac54db3c-6fa2-57e2-979c-18406b95fc9f",
+   "building_id": "76b7c050-8be1-5ab5-a639-91cff4b750fd",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.208663,
+   "lng": -97.444481,
+   "verified_at": null
+  },
+  {
+   "id": "95143098-eb6d-57ad-a67d-8965922d7f5e",
+   "building_id": "76b7c050-8be1-5ab5-a639-91cff4b750fd",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.208501,
+   "lng": -97.444481,
+   "verified_at": null
+  },
+  {
+   "id": "3195835f-ae65-50aa-b598-218603cbd193",
+   "building_id": "76b7c050-8be1-5ab5-a639-91cff4b750fd",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.208501,
+   "lng": -97.444481,
+   "verified_at": null
+  },
+  {
+   "id": "beb18525-b1dc-52cb-8e4b-dfec396245f9",
+   "building_id": "c943ec5e-4544-5529-8b81-9888f2a79feb",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Carson Engineering Center.",
+   "floor": "1",
+   "lat": 35.210758,
+   "lng": -97.443003,
+   "verified_at": null
+  },
+  {
+   "id": "2cb4471e-df33-5a5c-b22a-29f9c2f19609",
+   "building_id": "c943ec5e-4544-5529-8b81-9888f2a79feb",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.210758,
+   "lng": -97.443003,
+   "verified_at": null
+  },
+  {
+   "id": "31e5f898-8dc4-5d64-9295-c58bb4ec1cdd",
+   "building_id": "c943ec5e-4544-5529-8b81-9888f2a79feb",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.210758,
+   "lng": -97.442805,
+   "verified_at": null
+  },
+  {
+   "id": "57eed251-a515-5b80-b5e4-3220d0e29d22",
+   "building_id": "c943ec5e-4544-5529-8b81-9888f2a79feb",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.210758,
+   "lng": -97.442805,
+   "verified_at": null
+  },
+  {
+   "id": "751da0a4-e94f-560c-a6c6-67c1731df54b",
+   "building_id": "c943ec5e-4544-5529-8b81-9888f2a79feb",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the north entrance.",
+   "floor": "1",
+   "lat": 35.210938,
+   "lng": -97.442805,
+   "verified_at": null
+  },
+  {
+   "id": "c627d735-8840-56d7-84f9-a30e7c526bd0",
+   "building_id": "c943ec5e-4544-5529-8b81-9888f2a79feb",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.210758,
+   "lng": -97.442805,
+   "verified_at": null
+  },
+  {
+   "id": "27df30da-196e-5b9b-9427-e0f9587aef15",
+   "building_id": "f9844d38-b55d-5044-967f-220a28abfa7a",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Catlett Music Center.",
+   "floor": "1",
+   "lat": 35.210574,
+   "lng": -97.448421,
+   "verified_at": null
+  },
+  {
+   "id": "add88538-1deb-5b0e-8dad-1176275669cc",
+   "building_id": "f9844d38-b55d-5044-967f-220a28abfa7a",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.210574,
+   "lng": -97.448421,
+   "verified_at": null
+  },
+  {
+   "id": "21c6ba8d-fd72-5a37-a6b6-4241a8ee6c3e",
+   "building_id": "f9844d38-b55d-5044-967f-220a28abfa7a",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.210412,
+   "lng": -97.448421,
+   "verified_at": null
+  },
+  {
+   "id": "436df785-dae2-57a9-bda7-b9e83d59f201",
+   "building_id": "f9844d38-b55d-5044-967f-220a28abfa7a",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.210412,
+   "lng": -97.448421,
+   "verified_at": null
+  },
+  {
+   "id": "8534f769-7e64-5061-8d16-af30dfe46f65",
+   "building_id": "f9844d38-b55d-5044-967f-220a28abfa7a",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.210412,
+   "lng": -97.448421,
+   "verified_at": null
+  },
+  {
+   "id": "3fcc5241-3b9b-5730-a909-43e605dd4bd2",
+   "building_id": "64292ecb-5970-5c6e-9110-04098d9783f8",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Chemistry Building.",
+   "floor": "1",
+   "lat": 35.209402,
+   "lng": -97.446104,
+   "verified_at": null
+  },
+  {
+   "id": "3247020b-df54-5af2-a545-f4633eaf3eee",
+   "building_id": "64292ecb-5970-5c6e-9110-04098d9783f8",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.209402,
+   "lng": -97.446104,
+   "verified_at": null
+  },
+  {
+   "id": "bd430ce2-483f-580f-b1df-ad8f4a9839b2",
+   "building_id": "64292ecb-5970-5c6e-9110-04098d9783f8",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.209402,
+   "lng": -97.446302,
+   "verified_at": null
+  },
+  {
+   "id": "afbe2e0a-4267-5ff5-9aaa-6507930cd3d5",
+   "building_id": "64292ecb-5970-5c6e-9110-04098d9783f8",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.209402,
+   "lng": -97.446302,
+   "verified_at": null
+  },
+  {
+   "id": "b20905e9-6a20-5aa6-a232-f2c6bda1e3de",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Devon Energy Hall.",
+   "floor": "1",
+   "lat": 35.21076,
+   "lng": -97.441598,
+   "verified_at": null
+  },
+  {
+   "id": "1bf4f5c0-1148-50b0-84cf-56da09d44d12",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.21076,
+   "lng": -97.441598,
+   "verified_at": null
+  },
+  {
+   "id": "5a35b0f5-eab4-5ce7-8c1d-5e77ede78c96",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.21076,
+   "lng": -97.441796,
+   "verified_at": null
+  },
+  {
+   "id": "fc0cba3c-61c5-5fa8-90ae-5781873b2c2b",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.21076,
+   "lng": -97.441796,
+   "verified_at": null
+  },
+  {
+   "id": "3625ab1e-0726-580d-82d6-c8025dd9d376",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the south entrance.",
+   "floor": "1",
+   "lat": 35.21058,
+   "lng": -97.441796,
+   "verified_at": null
+  },
+  {
+   "id": "f3551dd1-946f-560e-81fa-10f3a09eab6a",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.21076,
+   "lng": -97.441796,
+   "verified_at": null
+  },
+  {
+   "id": "cf090b3c-3755-56db-8005-f40cd341ff2b",
+   "building_id": "c17bb8dd-f07f-5449-964e-06e552209648",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Gallogly Hall.",
+   "floor": "1",
+   "lat": 35.21018,
+   "lng": -97.442469,
+   "verified_at": null
+  },
+  {
+   "id": "87648ff2-00a1-5572-aa0b-727c16278028",
+   "building_id": "c17bb8dd-f07f-5449-964e-06e552209648",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.21018,
+   "lng": -97.442469,
+   "verified_at": null
+  },
+  {
+   "id": "5b62f7db-877f-5845-9083-526d7336f613",
+   "building_id": "c17bb8dd-f07f-5449-964e-06e552209648",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.21018,
+   "lng": -97.442271,
+   "verified_at": null
+  },
+  {
+   "id": "89cd9807-0e48-50eb-ba63-3f488b7b0aa7",
+   "building_id": "c17bb8dd-f07f-5449-964e-06e552209648",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.21018,
+   "lng": -97.442271,
+   "verified_at": null
+  },
+  {
+   "id": "330f1aff-2e39-5632-9b9c-3b5e29db5824",
+   "building_id": "53359cdf-4f55-5dd7-a0af-64a48944bd9d",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Felgar Hall.",
+   "floor": "1",
+   "lat": 35.21022,
+   "lng": -97.443201,
+   "verified_at": null
+  },
+  {
+   "id": "9d9b8e92-ebd1-56c4-9325-1a8324d457d1",
+   "building_id": "53359cdf-4f55-5dd7-a0af-64a48944bd9d",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.21022,
+   "lng": -97.443201,
+   "verified_at": null
+  },
+  {
+   "id": "e24f30ac-6fc6-5d8a-80e9-3741b7aec830",
+   "building_id": "53359cdf-4f55-5dd7-a0af-64a48944bd9d",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.21022,
+   "lng": -97.443003,
+   "verified_at": null
+  },
+  {
+   "id": "a1c1e67a-be79-5739-9b04-f95b6929d0ae",
+   "building_id": "53359cdf-4f55-5dd7-a0af-64a48944bd9d",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.21022,
+   "lng": -97.443003,
+   "verified_at": null
+  },
+  {
+   "id": "610f4d1e-c629-5abc-95e8-6fb8cb2b9298",
+   "building_id": "cb7dc034-9a0a-56ce-ad24-c11588619be4",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Sarkeys Energy Center.",
+   "floor": "1",
+   "lat": 35.210401,
+   "lng": -97.44064,
+   "verified_at": null
+  },
+  {
+   "id": "2cb36912-9f8d-5163-a62c-ce511c0dd438",
+   "building_id": "cb7dc034-9a0a-56ce-ad24-c11588619be4",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.210401,
+   "lng": -97.44064,
+   "verified_at": null
+  },
+  {
+   "id": "08335c48-7c52-523f-8517-c73b6b9546ea",
+   "building_id": "cb7dc034-9a0a-56ce-ad24-c11588619be4",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.210401,
+   "lng": -97.440442,
+   "verified_at": null
+  },
+  {
+   "id": "48829dd7-dab4-5ea8-b53e-7de1b19b3b9f",
+   "building_id": "cb7dc034-9a0a-56ce-ad24-c11588619be4",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.210401,
+   "lng": -97.440442,
+   "verified_at": null
+  },
+  {
+   "id": "5d77a7e1-ef4f-57d3-80a9-80de2ada5f8f",
+   "building_id": "cb7dc034-9a0a-56ce-ad24-c11588619be4",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.210401,
+   "lng": -97.440442,
+   "verified_at": null
+  },
+  {
+   "id": "96b58a87-7df5-56a6-8118-a9a82dc8bb7b",
+   "building_id": "752e97fe-576e-500d-8924-3d66b4253a7a",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Physical Sciences Center.",
+   "floor": "1",
+   "lat": 35.209309,
+   "lng": -97.447069,
+   "verified_at": null
+  },
+  {
+   "id": "cfb19447-167b-5f20-a991-eb8dd295e13f",
+   "building_id": "752e97fe-576e-500d-8924-3d66b4253a7a",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.209309,
+   "lng": -97.447069,
+   "verified_at": null
+  },
+  {
+   "id": "b786853c-a5ad-5766-91c5-f83469993c70",
+   "building_id": "752e97fe-576e-500d-8924-3d66b4253a7a",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.209309,
+   "lng": -97.447267,
+   "verified_at": null
+  },
+  {
+   "id": "7c72b54a-3092-5a1e-b451-1c22ae0c0fb4",
+   "building_id": "752e97fe-576e-500d-8924-3d66b4253a7a",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.209309,
+   "lng": -97.447267,
+   "verified_at": null
+  },
+  {
+   "id": "5adb1069-a3dc-53b2-9498-a6fdfd98af01",
+   "building_id": "752e97fe-576e-500d-8924-3d66b4253a7a",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the west entrance.",
+   "floor": "1",
+   "lat": 35.209309,
+   "lng": -97.447487,
+   "verified_at": null
+  },
+  {
+   "id": "d048e4c9-30ec-5caa-9e21-88648482a468",
+   "building_id": "c2303529-d70e-5572-805f-a7e9e09262ca",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Fred Jones Jr. Museum of Art.",
+   "floor": "1",
+   "lat": 35.210556,
+   "lng": -97.447323,
+   "verified_at": null
+  },
+  {
+   "id": "62a47601-1178-5eb7-97d9-dc604a7cec98",
+   "building_id": "c2303529-d70e-5572-805f-a7e9e09262ca",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.210556,
+   "lng": -97.447323,
+   "verified_at": null
+  },
+  {
+   "id": "a0bc895c-9491-5d4c-8e4c-4b0e42f7efa2",
+   "building_id": "c2303529-d70e-5572-805f-a7e9e09262ca",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.210718,
+   "lng": -97.447323,
+   "verified_at": null
+  },
+  {
+   "id": "e76602bc-b964-5d37-80ee-3ce900870275",
+   "building_id": "c2303529-d70e-5572-805f-a7e9e09262ca",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.210718,
+   "lng": -97.447323,
+   "verified_at": null
+  },
+  {
+   "id": "7a40c34d-d942-5bf2-8ecf-742f45221afa",
+   "building_id": "c2303529-d70e-5572-805f-a7e9e09262ca",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the west entrance.",
+   "floor": "1",
+   "lat": 35.210718,
+   "lng": -97.447543,
+   "verified_at": null
+  },
+  {
+   "id": "e4796f9a-f01a-5e56-832a-d27c6e9c16e0",
+   "building_id": "c2303529-d70e-5572-805f-a7e9e09262ca",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.210718,
+   "lng": -97.447323,
+   "verified_at": null
+  },
+  {
+   "id": "b93a161a-f697-5ae7-9880-71a357a45d20",
+   "building_id": "a40e1bb2-7b4d-5eb2-925a-255e624429b9",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Jacobson Hall.",
+   "floor": "1",
+   "lat": 35.21029,
+   "lng": -97.444717,
+   "verified_at": null
+  },
+  {
+   "id": "1f773d2e-51f6-599f-a22b-4a31eba8c0f2",
+   "building_id": "a40e1bb2-7b4d-5eb2-925a-255e624429b9",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.21029,
+   "lng": -97.444717,
+   "verified_at": null
+  },
+  {
+   "id": "5ae4e873-42d8-5ad4-bc28-0f7198d817b6",
+   "building_id": "a40e1bb2-7b4d-5eb2-925a-255e624429b9",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.21029,
+   "lng": -97.444915,
+   "verified_at": null
+  },
+  {
+   "id": "b7b9971c-32fb-5fe6-aa28-a8728e122913",
+   "building_id": "a40e1bb2-7b4d-5eb2-925a-255e624429b9",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.21029,
+   "lng": -97.444915,
+   "verified_at": null
+  },
+  {
+   "id": "1821b45f-8538-58f9-9566-34544f972fe7",
+   "building_id": "410a7517-f4b5-5cac-b7c0-f145b4a74e95",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Goddard Health Center.",
+   "floor": "1",
+   "lat": 35.208413,
+   "lng": -97.448354,
+   "verified_at": null
+  },
+  {
+   "id": "8ebf5039-f3b8-5dd1-bac3-899efa0ebee4",
+   "building_id": "410a7517-f4b5-5cac-b7c0-f145b4a74e95",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.208413,
+   "lng": -97.448354,
+   "verified_at": null
+  },
+  {
+   "id": "a6fe7665-ab6a-524b-b3c2-24eea54cdaad",
+   "building_id": "410a7517-f4b5-5cac-b7c0-f145b4a74e95",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.208413,
+   "lng": -97.448552,
+   "verified_at": null
+  },
+  {
+   "id": "95a72a2b-ae18-54f4-89a8-be588ac8ca5a",
+   "building_id": "410a7517-f4b5-5cac-b7c0-f145b4a74e95",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.208413,
+   "lng": -97.448552,
+   "verified_at": null
+  },
+  {
+   "id": "caf72cff-4387-59cb-b8dc-068708956b22",
+   "building_id": "b3ac1c1e-92ea-5ff3-936e-3e44ebf61ab7",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Ellison Hall.",
+   "floor": "1",
+   "lat": 35.207767,
+   "lng": -97.447387,
+   "verified_at": null
+  },
+  {
+   "id": "56cf1375-0421-5e2b-abaa-945da626c01d",
+   "building_id": "b3ac1c1e-92ea-5ff3-936e-3e44ebf61ab7",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.207767,
+   "lng": -97.447387,
+   "verified_at": null
+  },
+  {
+   "id": "b103033f-a16b-596f-beb9-be5c86ea0b34",
+   "building_id": "b3ac1c1e-92ea-5ff3-936e-3e44ebf61ab7",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.207929,
+   "lng": -97.447387,
+   "verified_at": null
+  },
+  {
+   "id": "a90b1de0-45f7-5fab-bf7e-eaa55637e3f8",
+   "building_id": "b3ac1c1e-92ea-5ff3-936e-3e44ebf61ab7",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.207929,
+   "lng": -97.447387,
+   "verified_at": null
+  },
+  {
+   "id": "939fadfc-62aa-509e-848a-0ef5fdb71985",
+   "building_id": "aea9a921-4b07-5055-8196-5bcdd4780626",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Farzaneh Hall.",
+   "floor": "1",
+   "lat": 35.207008,
+   "lng": -97.447708,
+   "verified_at": null
+  },
+  {
+   "id": "983f2498-5fd3-5982-8f26-c3ba9eda00a2",
+   "building_id": "aea9a921-4b07-5055-8196-5bcdd4780626",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.207008,
+   "lng": -97.447708,
+   "verified_at": null
+  },
+  {
+   "id": "0124c709-ce8e-535e-951b-3a96bbfa2c24",
+   "building_id": "aea9a921-4b07-5055-8196-5bcdd4780626",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.207008,
+   "lng": -97.44751,
+   "verified_at": null
+  },
+  {
+   "id": "6bbf533b-1e3b-57c1-a615-267516bc32ab",
+   "building_id": "aea9a921-4b07-5055-8196-5bcdd4780626",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.207008,
+   "lng": -97.44751,
+   "verified_at": null
+  },
+  {
+   "id": "bc16461d-8074-5552-bf5a-ea7831afbc0e",
+   "building_id": "aea9a921-4b07-5055-8196-5bcdd4780626",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the north entrance.",
+   "floor": "1",
+   "lat": 35.207188,
+   "lng": -97.44751,
+   "verified_at": null
+  },
+  {
+   "id": "26d47e8b-bce3-5c82-8370-64a396618282",
+   "building_id": "9d4ab276-752f-5343-9a0f-0f7e81f73cb7",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Nielsen Hall.",
+   "floor": "1",
+   "lat": 35.206917,
+   "lng": -97.446738,
+   "verified_at": null
+  },
+  {
+   "id": "36f57c3c-240d-5a7e-a139-4e6f06e732a7",
+   "building_id": "9d4ab276-752f-5343-9a0f-0f7e81f73cb7",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.206917,
+   "lng": -97.446738,
+   "verified_at": null
+  },
+  {
+   "id": "154517d0-0aca-5314-90f6-2df8399266fe",
+   "building_id": "9d4ab276-752f-5343-9a0f-0f7e81f73cb7",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.207079,
+   "lng": -97.446738,
+   "verified_at": null
+  },
+  {
+   "id": "5c99a5b7-292e-5bf3-92b6-79c5a5d03c77",
+   "building_id": "9d4ab276-752f-5343-9a0f-0f7e81f73cb7",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.207079,
+   "lng": -97.446738,
+   "verified_at": null
+  },
+  {
+   "id": "1c36a7b8-663e-53d8-962f-ce52954ef2a5",
+   "building_id": "50175463-eead-5e06-88e7-36cdec60ceec",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Kaufman Hall.",
+   "floor": "1",
+   "lat": 35.205952,
+   "lng": -97.446621,
+   "verified_at": null
+  },
+  {
+   "id": "857ec481-0f02-5792-8fd4-b0382ae4fa23",
+   "building_id": "50175463-eead-5e06-88e7-36cdec60ceec",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.205952,
+   "lng": -97.446621,
+   "verified_at": null
+  },
+  {
+   "id": "3501666a-4f28-5973-8b30-e2d35dedfe7c",
+   "building_id": "50175463-eead-5e06-88e7-36cdec60ceec",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.206114,
+   "lng": -97.446621,
+   "verified_at": null
+  },
+  {
+   "id": "d5f7ebe6-e830-500f-8f3b-da6f8926562c",
+   "building_id": "50175463-eead-5e06-88e7-36cdec60ceec",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.206114,
+   "lng": -97.446621,
+   "verified_at": null
+  },
+  {
+   "id": "4494322c-0912-56f6-9f3f-aba8aab9deae",
+   "building_id": "50175463-eead-5e06-88e7-36cdec60ceec",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the east entrance.",
+   "floor": "1",
+   "lat": 35.206114,
+   "lng": -97.446401,
+   "verified_at": null
+  },
+  {
+   "id": "de27c05b-0d0e-52c7-9adc-9e51b7179a86",
+   "building_id": "ea896d54-621a-581b-aea7-e4715f16d835",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Lin Hall.",
+   "floor": "1",
+   "lat": 35.206487,
+   "lng": -97.44657,
+   "verified_at": null
+  },
+  {
+   "id": "9703abf7-7ef6-52c2-a680-d3fda7f2d5d6",
+   "building_id": "ea896d54-621a-581b-aea7-e4715f16d835",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.206487,
+   "lng": -97.44657,
+   "verified_at": null
+  },
+  {
+   "id": "43a1c1c1-1a4a-5149-a17e-f9a78a93f81a",
+   "building_id": "ea896d54-621a-581b-aea7-e4715f16d835",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.206649,
+   "lng": -97.44657,
+   "verified_at": null
+  },
+  {
+   "id": "0450732a-7308-5671-a98b-c9fb5e56c02e",
+   "building_id": "ea896d54-621a-581b-aea7-e4715f16d835",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.206649,
+   "lng": -97.44657,
+   "verified_at": null
+  },
+  {
+   "id": "b84d3341-e249-5db5-8e36-7125e53fbf5c",
+   "building_id": "ea896d54-621a-581b-aea7-e4715f16d835",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the east entrance.",
+   "floor": "1",
+   "lat": 35.206649,
+   "lng": -97.44635,
+   "verified_at": null
+  },
+  {
+   "id": "5156efa7-ddcf-5196-8097-8b96410a652e",
+   "building_id": "1858bd64-46a0-5ecb-9a85-cd5eff59dfd1",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Collings Hall.",
+   "floor": "1",
+   "lat": 35.205569,
+   "lng": -97.446719,
+   "verified_at": null
+  },
+  {
+   "id": "55dff65d-6df4-56a3-96bb-a259cff739a7",
+   "building_id": "1858bd64-46a0-5ecb-9a85-cd5eff59dfd1",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.205569,
+   "lng": -97.446719,
+   "verified_at": null
+  },
+  {
+   "id": "3994842e-2b77-5e5f-86ad-9eab3ec57b80",
+   "building_id": "1858bd64-46a0-5ecb-9a85-cd5eff59dfd1",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.205569,
+   "lng": -97.446521,
+   "verified_at": null
+  },
+  {
+   "id": "3a7b6e99-023f-5193-a7b3-3c8db108dd07",
+   "building_id": "1858bd64-46a0-5ecb-9a85-cd5eff59dfd1",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.205569,
+   "lng": -97.446521,
+   "verified_at": null
+  },
+  {
+   "id": "90900170-7c20-5270-b2b9-4d4bc08b10fa",
+   "building_id": "1858bd64-46a0-5ecb-9a85-cd5eff59dfd1",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.205569,
+   "lng": -97.446521,
+   "verified_at": null
+  },
+  {
+   "id": "38e7bfed-105a-5663-8f2d-4dce17f1a33e",
+   "building_id": "fcf17c1c-7f44-57bd-8930-572b03c4e308",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Copeland Hall.",
+   "floor": "1",
+   "lat": 35.204759,
+   "lng": -97.446785,
+   "verified_at": null
+  },
+  {
+   "id": "b9862551-4279-56b3-b1a5-a3144b588c9f",
+   "building_id": "fcf17c1c-7f44-57bd-8930-572b03c4e308",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.204759,
+   "lng": -97.446785,
+   "verified_at": null
+  },
+  {
+   "id": "27b0b9c2-9a68-54b5-81dd-4e8367e3ab28",
+   "building_id": "fcf17c1c-7f44-57bd-8930-572b03c4e308",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.204759,
+   "lng": -97.446587,
+   "verified_at": null
+  },
+  {
+   "id": "1ded645a-5e1e-5c10-b6ef-5465ef01fab3",
+   "building_id": "fcf17c1c-7f44-57bd-8930-572b03c4e308",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.204759,
+   "lng": -97.446587,
+   "verified_at": null
+  },
+  {
+   "id": "43801c9f-bf28-5cbf-8ef5-9f15875cef5d",
+   "building_id": "fcf17c1c-7f44-57bd-8930-572b03c4e308",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the south entrance.",
+   "floor": "1",
+   "lat": 35.204579,
+   "lng": -97.446587,
+   "verified_at": null
+  },
+  {
+   "id": "dd38d5cb-d078-5865-bff9-8f2b1563f1df",
+   "building_id": "d056ef5d-92fd-5017-afec-2a4fc5a195dd",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Dale Hall.",
+   "floor": "1",
+   "lat": 35.204289,
+   "lng": -97.44644,
+   "verified_at": null
+  },
+  {
+   "id": "71f77826-3a51-546b-9df1-22777c63ae8e",
+   "building_id": "d056ef5d-92fd-5017-afec-2a4fc5a195dd",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.204289,
+   "lng": -97.44644,
+   "verified_at": null
+  },
+  {
+   "id": "9da51add-e13e-5b7b-8e79-ae27be8f09a3",
+   "building_id": "d056ef5d-92fd-5017-afec-2a4fc5a195dd",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.204289,
+   "lng": -97.446638,
+   "verified_at": null
+  },
+  {
+   "id": "69498ae0-1a71-5989-a7c3-9681f624be35",
+   "building_id": "d056ef5d-92fd-5017-afec-2a4fc5a195dd",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.204289,
+   "lng": -97.446638,
+   "verified_at": null
+  },
+  {
+   "id": "0c517ea8-1db7-53aa-b50b-43785f37a5b7",
+   "building_id": "806edeb8-6f25-5787-8618-7a02313b5ed7",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Dale Hall Tower.",
+   "floor": "1",
+   "lat": 35.204443,
+   "lng": -97.447218,
+   "verified_at": null
+  },
+  {
+   "id": "85de1f06-5969-5d73-af7d-56c8cea89e1b",
+   "building_id": "806edeb8-6f25-5787-8618-7a02313b5ed7",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.204443,
+   "lng": -97.447218,
+   "verified_at": null
+  },
+  {
+   "id": "378c5dc3-06d1-5202-88b4-e5856ae98c9b",
+   "building_id": "806edeb8-6f25-5787-8618-7a02313b5ed7",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.204281,
+   "lng": -97.447218,
+   "verified_at": null
+  },
+  {
+   "id": "c01b6c1c-8cbd-5115-9dbe-73b5a44fd168",
+   "building_id": "806edeb8-6f25-5787-8618-7a02313b5ed7",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.204281,
+   "lng": -97.447218,
+   "verified_at": null
+  },
+  {
+   "id": "83b466bb-3e2f-5ed1-ae20-27a3a6079042",
+   "building_id": "806edeb8-6f25-5787-8618-7a02313b5ed7",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.204281,
+   "lng": -97.447218,
+   "verified_at": null
+  },
+  {
+   "id": "2482d88c-9d22-5b08-898a-90b80b4144cb",
+   "building_id": "2c7f13cd-3470-5665-a8cb-36f586724ecc",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Gould Hall.",
+   "floor": "1",
+   "lat": 35.205272,
+   "lng": -97.444899,
+   "verified_at": null
+  },
+  {
+   "id": "21a3005e-15f1-5a36-90bd-afae893b52b2",
+   "building_id": "2c7f13cd-3470-5665-a8cb-36f586724ecc",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.205272,
+   "lng": -97.444899,
+   "verified_at": null
+  },
+  {
+   "id": "83efa2cc-b892-5cf9-8bc4-21922f9f19c3",
+   "building_id": "2c7f13cd-3470-5665-a8cb-36f586724ecc",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.205434,
+   "lng": -97.444899,
+   "verified_at": null
+  },
+  {
+   "id": "e489b1aa-c561-5119-b684-e53104983eb9",
+   "building_id": "2c7f13cd-3470-5665-a8cb-36f586724ecc",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.205434,
+   "lng": -97.444899,
+   "verified_at": null
+  },
+  {
+   "id": "1b1ca905-8557-58f8-b635-96c0c4e43f13",
+   "building_id": "2c7f13cd-3470-5665-a8cb-36f586724ecc",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the east entrance.",
+   "floor": "1",
+   "lat": 35.205434,
+   "lng": -97.444679,
+   "verified_at": null
+  },
+  {
+   "id": "4516d326-f479-5a64-b956-e39b7762aa4e",
+   "building_id": "31a98d36-dc2a-589f-9ad5-021aec7344bd",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Gaylord Hall.",
+   "floor": "1",
+   "lat": 35.204673,
+   "lng": -97.444872,
+   "verified_at": null
+  },
+  {
+   "id": "fa4963ec-40ca-5e73-9c05-0b36a28fd512",
+   "building_id": "31a98d36-dc2a-589f-9ad5-021aec7344bd",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.204673,
+   "lng": -97.444872,
+   "verified_at": null
+  },
+  {
+   "id": "0f21af24-43c9-57a7-89e2-cb707e17c03b",
+   "building_id": "31a98d36-dc2a-589f-9ad5-021aec7344bd",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.204511,
+   "lng": -97.444872,
+   "verified_at": null
+  },
+  {
+   "id": "5014ec29-44c4-5176-b96b-0ce4408133a0",
+   "building_id": "31a98d36-dc2a-589f-9ad5-021aec7344bd",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.204511,
+   "lng": -97.444872,
+   "verified_at": null
+  },
+  {
+   "id": "8277b74b-2ce9-52f7-8be3-2f47da9a550c",
+   "building_id": "cdc5541c-2a4f-5059-a44c-a0164ce1de6b",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of George Lynn Cross Hall.",
+   "floor": "1",
+   "lat": 35.206546,
+   "lng": -97.444849,
+   "verified_at": null
+  },
+  {
+   "id": "7230cfbd-e776-5651-baf2-344beffc84f9",
+   "building_id": "cdc5541c-2a4f-5059-a44c-a0164ce1de6b",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.206546,
+   "lng": -97.444849,
+   "verified_at": null
+  },
+  {
+   "id": "5d04804d-c6e9-58a4-889d-91a9bf5ffb77",
+   "building_id": "cdc5541c-2a4f-5059-a44c-a0164ce1de6b",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.206546,
+   "lng": -97.445047,
+   "verified_at": null
+  },
+  {
+   "id": "c777a0e7-77d1-5bc3-aa99-85993ea600e4",
+   "building_id": "cdc5541c-2a4f-5059-a44c-a0164ce1de6b",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.206546,
+   "lng": -97.445047,
+   "verified_at": null
+  },
+  {
+   "id": "72f174e9-7364-5912-b921-b5c872b3904e",
+   "building_id": "4c0a07b5-84e0-5cfc-b87b-a09d1e620201",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Richards Hall.",
+   "floor": "1",
+   "lat": 35.207226,
+   "lng": -97.444762,
+   "verified_at": null
+  },
+  {
+   "id": "b93fcba4-4799-5b2e-accd-db95108b5451",
+   "building_id": "4c0a07b5-84e0-5cfc-b87b-a09d1e620201",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.207226,
+   "lng": -97.444762,
+   "verified_at": null
+  },
+  {
+   "id": "7bb7c5ed-1bfc-5d95-b318-607cfe148d8a",
+   "building_id": "4c0a07b5-84e0-5cfc-b87b-a09d1e620201",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.207064,
+   "lng": -97.444762,
+   "verified_at": null
+  },
+  {
+   "id": "576ef4ac-9a25-5ed8-b3b5-4c1b2f1f823e",
+   "building_id": "4c0a07b5-84e0-5cfc-b87b-a09d1e620201",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.207064,
+   "lng": -97.444762,
+   "verified_at": null
+  },
+  {
+   "id": "03e6ec28-d893-5f57-84e8-6e058cbb9fa9",
+   "building_id": "4c0a07b5-84e0-5cfc-b87b-a09d1e620201",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the south entrance.",
+   "floor": "1",
+   "lat": 35.206884,
+   "lng": -97.444762,
+   "verified_at": null
+  },
+  {
+   "id": "e66ba05a-d52e-57b5-8990-4cb62baf5703",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Lissa and Cy Wagner Hall.",
+   "floor": "1",
+   "lat": 35.208555,
+   "lng": -97.443079,
+   "verified_at": null
+  },
+  {
+   "id": "f70a60b8-ee00-5691-bdb6-fdfe56748720",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.208555,
+   "lng": -97.443079,
+   "verified_at": null
+  },
+  {
+   "id": "218fd696-1555-51cb-8bb2-4edb0b5e8815",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.208393,
+   "lng": -97.443079,
+   "verified_at": null
+  },
+  {
+   "id": "559c6c20-b33a-5c22-951a-495e9c87681b",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.208393,
+   "lng": -97.443079,
+   "verified_at": null
+  },
+  {
+   "id": "cfc50515-7306-5263-b0bd-f48096211e03",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the south entrance.",
+   "floor": "1",
+   "lat": 35.208213,
+   "lng": -97.443079,
+   "verified_at": null
+  },
+  {
+   "id": "bc2a5302-49dc-505b-9e77-d2a90e53aef4",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.208393,
+   "lng": -97.443079,
+   "verified_at": null
+  },
+  {
+   "id": "83ae1e8f-2a89-5431-a546-0d8bb640be38",
+   "building_id": "60d00009-4d46-5f8d-ad46-2793f33dc747",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Cate Center 1.",
+   "floor": "1",
+   "lat": 35.20351,
+   "lng": -97.444918,
+   "verified_at": null
+  },
+  {
+   "id": "d90af588-2823-5f8e-a7a3-3ed84db4822b",
+   "building_id": "60d00009-4d46-5f8d-ad46-2793f33dc747",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.20351,
+   "lng": -97.444918,
+   "verified_at": null
+  },
+  {
+   "id": "338663cc-f2f6-534c-9906-fad066604ab2",
+   "building_id": "60d00009-4d46-5f8d-ad46-2793f33dc747",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.20351,
+   "lng": -97.445116,
+   "verified_at": null
+  },
+  {
+   "id": "6d33ba47-0cc5-5e09-8fb2-3e5196e2bf9a",
+   "building_id": "60d00009-4d46-5f8d-ad46-2793f33dc747",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.20351,
+   "lng": -97.445116,
+   "verified_at": null
+  },
+  {
+   "id": "b25e138f-d6ab-5be4-819f-ba8636ed5cf2",
+   "building_id": "60d00009-4d46-5f8d-ad46-2793f33dc747",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the north entrance.",
+   "floor": "1",
+   "lat": 35.20369,
+   "lng": -97.445116,
+   "verified_at": null
+  },
+  {
+   "id": "f507b008-cf01-55f4-a0d4-784b57be4d26",
+   "building_id": "60d00009-4d46-5f8d-ad46-2793f33dc747",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.20351,
+   "lng": -97.445116,
+   "verified_at": null
+  },
+  {
+   "id": "47fca8a7-d60f-587e-b13d-e6300b8926bb",
+   "building_id": "d6d8f71b-fecd-579c-86ae-074d4be56b2d",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of David L. Boren Hall.",
+   "floor": "1",
+   "lat": 35.203146,
+   "lng": -97.44467,
+   "verified_at": null
+  },
+  {
+   "id": "eaa9a7ee-bff8-5792-98a3-1f808e55685a",
+   "building_id": "d6d8f71b-fecd-579c-86ae-074d4be56b2d",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.203146,
+   "lng": -97.44467,
+   "verified_at": null
+  },
+  {
+   "id": "45045fca-6c67-5246-b30b-33a728d10a2b",
+   "building_id": "d6d8f71b-fecd-579c-86ae-074d4be56b2d",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.203146,
+   "lng": -97.444868,
+   "verified_at": null
+  },
+  {
+   "id": "564079f9-31a1-5864-bcb0-749133948c10",
+   "building_id": "d6d8f71b-fecd-579c-86ae-074d4be56b2d",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.203146,
+   "lng": -97.444868,
+   "verified_at": null
+  },
+  {
+   "id": "4e2067f3-434e-53d6-9ba5-4eb2fdb290f6",
+   "building_id": "d6d8f71b-fecd-579c-86ae-074d4be56b2d",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the west entrance.",
+   "floor": "1",
+   "lat": 35.203146,
+   "lng": -97.445088,
+   "verified_at": null
+  },
+  {
+   "id": "eff5558a-086e-538f-8e98-32f2d58a2b52",
+   "building_id": "d5d49cb9-ed3b-54cf-832b-52d7ecd8ef2f",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Couch Restaurants.",
+   "floor": "1",
+   "lat": 35.200179,
+   "lng": -97.445704,
+   "verified_at": null
+  },
+  {
+   "id": "124f14fc-e2c4-52d3-9d80-4fa9c1443efa",
+   "building_id": "d5d49cb9-ed3b-54cf-832b-52d7ecd8ef2f",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.200179,
+   "lng": -97.445704,
+   "verified_at": null
+  },
+  {
+   "id": "0e150452-c2e4-5cdc-82a5-bcd46f9e76ee",
+   "building_id": "d5d49cb9-ed3b-54cf-832b-52d7ecd8ef2f",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.200341,
+   "lng": -97.445704,
+   "verified_at": null
+  },
+  {
+   "id": "4d539aa8-7234-58b3-9358-85d2f7abc7c1",
+   "building_id": "d5d49cb9-ed3b-54cf-832b-52d7ecd8ef2f",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.200341,
+   "lng": -97.445704,
+   "verified_at": null
+  },
+  {
+   "id": "cc885732-d524-58f5-9692-f2944683f8c9",
+   "building_id": "17caf6c4-c152-5e5e-8c3b-5299a8f5e065",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the north side of Sarkeys Fitness Center.",
+   "floor": "1",
+   "lat": 35.201607,
+   "lng": -97.442954,
+   "verified_at": null
+  },
+  {
+   "id": "0d930710-8d5a-5767-b2a0-d32c47431a87",
+   "building_id": "17caf6c4-c152-5e5e-8c3b-5299a8f5e065",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the north entrance.",
+   "floor": "1",
+   "lat": 35.201607,
+   "lng": -97.442954,
+   "verified_at": null
+  },
+  {
+   "id": "fd75b735-3326-5b07-b3c0-0cd4ac9be3c1",
+   "building_id": "17caf6c4-c152-5e5e-8c3b-5299a8f5e065",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.201445,
+   "lng": -97.442954,
+   "verified_at": null
+  },
+  {
+   "id": "cd0254c3-da64-5575-a9d1-ea14be322cd2",
+   "building_id": "17caf6c4-c152-5e5e-8c3b-5299a8f5e065",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.201445,
+   "lng": -97.442954,
+   "verified_at": null
+  },
+  {
+   "id": "94af3c74-e15a-5293-bd8f-d8b21c94c0ef",
+   "building_id": "6fe462b5-1620-5edd-9971-0723733d7e18",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the east side of Andrew M. Coats Hall.",
+   "floor": "1",
+   "lat": 35.19597,
+   "lng": -97.446599,
+   "verified_at": null
+  },
+  {
+   "id": "ea1eb9d2-f393-5b1f-a627-51e801a45c48",
+   "building_id": "6fe462b5-1620-5edd-9971-0723733d7e18",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the east entrance.",
+   "floor": "1",
+   "lat": 35.19597,
+   "lng": -97.446599,
+   "verified_at": null
+  },
+  {
+   "id": "336369ef-83a2-5972-9561-b1495b2df043",
+   "building_id": "6fe462b5-1620-5edd-9971-0723733d7e18",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.19597,
+   "lng": -97.446797,
+   "verified_at": null
+  },
+  {
+   "id": "924aa5ae-14e2-5510-aec2-fbf6628a32fe",
+   "building_id": "6fe462b5-1620-5edd-9971-0723733d7e18",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.19597,
+   "lng": -97.446797,
+   "verified_at": null
+  },
+  {
+   "id": "745b56ba-9e19-5bb8-af11-0254c82bba77",
+   "building_id": "63ea5e0b-dca3-5480-a598-d47c6dafea57",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the south side of Sam Noble Oklahoma Museum of Natural History.",
+   "floor": "1",
+   "lat": 35.194251,
+   "lng": -97.449026,
+   "verified_at": null
+  },
+  {
+   "id": "2101bd56-50cd-5c41-aff6-65ba5a1e1bd2",
+   "building_id": "63ea5e0b-dca3-5480-a598-d47c6dafea57",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the south entrance.",
+   "floor": "1",
+   "lat": 35.194251,
+   "lng": -97.449026,
+   "verified_at": null
+  },
+  {
+   "id": "7f96bb86-337c-518e-a68e-dd920c9f0f2e",
+   "building_id": "63ea5e0b-dca3-5480-a598-d47c6dafea57",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.194413,
+   "lng": -97.449026,
+   "verified_at": null
+  },
+  {
+   "id": "824445b9-dfad-5a4a-ad94-063912323bdc",
+   "building_id": "63ea5e0b-dca3-5480-a598-d47c6dafea57",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.194413,
+   "lng": -97.449026,
+   "verified_at": null
+  },
+  {
+   "id": "45c633db-411c-5e60-8da5-2b24137f8bf3",
+   "building_id": "63ea5e0b-dca3-5480-a598-d47c6dafea57",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.194413,
+   "lng": -97.449026,
+   "verified_at": null
+  },
+  {
+   "id": "f5f4fd0a-eade-50f9-8db9-309684151ac7",
+   "building_id": "19810e83-38a2-58d3-905c-606b81768566",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of National Weather Center.",
+   "floor": "1",
+   "lat": 35.181566,
+   "lng": -97.440058,
+   "verified_at": null
+  },
+  {
+   "id": "403c3e2c-ba2d-51eb-8db6-34e7f2ea27b1",
+   "building_id": "19810e83-38a2-58d3-905c-606b81768566",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.181566,
+   "lng": -97.440058,
+   "verified_at": null
+  },
+  {
+   "id": "8e4c6ea6-61b4-5c95-b4be-e0532a9f0c81",
+   "building_id": "19810e83-38a2-58d3-905c-606b81768566",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.181566,
+   "lng": -97.43986,
+   "verified_at": null
+  },
+  {
+   "id": "c857b7fa-1f1d-5ffa-a9ba-147b6f278389",
+   "building_id": "19810e83-38a2-58d3-905c-606b81768566",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.181566,
+   "lng": -97.43986,
+   "verified_at": null
+  },
+  {
+   "id": "5dfceb7c-22fc-55a6-9afb-8f838f537917",
+   "building_id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Holmberg Hall.",
+   "floor": "1",
+   "lat": 35.20995,
+   "lng": -97.447698,
+   "verified_at": null
+  },
+  {
+   "id": "cf004654-03c2-53bd-b828-9f76bfb238aa",
+   "building_id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.20995,
+   "lng": -97.447698,
+   "verified_at": null
+  },
+  {
+   "id": "2442bc1d-2bb3-558b-b5d2-c390fdcdbabb",
+   "building_id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.20995,
+   "lng": -97.4475,
+   "verified_at": null
+  },
+  {
+   "id": "421a7e81-81f7-503b-a7d8-d4d16b28fd38",
+   "building_id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.20995,
+   "lng": -97.4475,
+   "verified_at": null
+  },
+  {
+   "id": "2a78aacb-34e0-5df9-88af-46f4dd4b4f94",
+   "building_id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the east entrance.",
+   "floor": "1",
+   "lat": 35.20995,
+   "lng": -97.44728,
+   "verified_at": null
+  },
+  {
+   "id": "ccbd2154-0bdf-5a83-a19f-3b88075fa4f5",
+   "building_id": "930cf676-5363-5417-90fc-2067e4c3d35b",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.20995,
+   "lng": -97.4475,
+   "verified_at": null
+  },
+  {
+   "id": "1bfd17c1-24ab-5602-a161-ec42687f5bbd",
+   "building_id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "feature_type": "accessible_entrance",
+   "description": "Step-free entrance on the west side of Monnet Hall.",
+   "floor": "1",
+   "lat": 35.2093,
+   "lng": -97.445698,
+   "verified_at": null
+  },
+  {
+   "id": "df00661a-102a-5f2c-9a89-6c3948872a9e",
+   "building_id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "feature_type": "automatic_door",
+   "description": "Push-button automatic door at the west entrance.",
+   "floor": "1",
+   "lat": 35.2093,
+   "lng": -97.445698,
+   "verified_at": null
+  },
+  {
+   "id": "a91a947a-410a-58d1-8698-c3848b44c5ac",
+   "building_id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "feature_type": "elevator",
+   "description": "Passenger elevator serving all public floors, inside the main lobby.",
+   "floor": "1",
+   "lat": 35.2093,
+   "lng": -97.4455,
+   "verified_at": null
+  },
+  {
+   "id": "eb040dc2-baca-5bf2-966a-b81937adf872",
+   "building_id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "feature_type": "accessible_restroom",
+   "description": "Single-user accessible restroom near the main lobby.",
+   "floor": "1",
+   "lat": 35.2093,
+   "lng": -97.4455,
+   "verified_at": null
+  },
+  {
+   "id": "f27fd5a8-e171-57eb-a51b-220fb7068749",
+   "building_id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "feature_type": "ramp",
+   "description": "Concrete ramp with handrails at the north entrance.",
+   "floor": "1",
+   "lat": 35.20948,
+   "lng": -97.4455,
+   "verified_at": null
+  },
+  {
+   "id": "575212b0-4131-56f3-9288-5eaf438474d2",
+   "building_id": "aa52132f-824d-526a-af46-f66cb21b86a7",
+   "feature_type": "braille_signage",
+   "description": "Braille room signs on every floor.",
+   "floor": null,
+   "lat": 35.2093,
+   "lng": -97.4455,
+   "verified_at": null
+  }
+ ],
+ "studySpaces": [
+  {
+   "id": "886f0bc8-1c04-5a19-89a4-b1301c5f8552",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "name": "Group study rooms",
+   "room": "LL1",
+   "capacity": 6,
+   "reservable": true,
+   "booking_url": "https://libraries.ou.edu/",
+   "hours": {
+    "mon": "07:30-02:00",
+    "tue": "07:30-02:00",
+    "wed": "07:30-02:00",
+    "thu": "07:30-02:00",
+    "fri": "07:30-18:00",
+    "sat": "10:00-18:00",
+    "sun": "12:00-02:00"
+   }
+  },
+  {
+   "id": "d28c0f50-2749-566c-ab82-9e787d38750f",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "name": "Learning Commons",
+   "room": "Main Floor",
+   "capacity": 120,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:30-02:00",
+    "tue": "07:30-02:00",
+    "wed": "07:30-02:00",
+    "thu": "07:30-02:00",
+    "fri": "07:30-18:00",
+    "sat": "10:00-18:00",
+    "sun": "12:00-02:00"
+   }
+  },
+  {
+   "id": "a23a2e95-deec-5c6d-8c27-00cba5b82fb3",
+   "building_id": "f80c0610-6b31-5771-9c62-ea282edf4a19",
+   "name": "Great Reading Room (quiet)",
+   "room": "2nd Floor",
+   "capacity": 80,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "08:00-22:00",
+    "tue": "08:00-22:00",
+    "wed": "08:00-22:00",
+    "thu": "08:00-22:00",
+    "fri": "08:00-18:00",
+    "sat": "10:00-18:00",
+    "sun": "12:00-22:00"
+   }
+  },
+  {
+   "id": "fb1935b8-d443-5ba6-a0b1-0c63a48081c0",
+   "building_id": "a636c12e-827b-553c-81cd-530c5a8059df",
+   "name": "Union study lounge",
+   "room": "2nd Floor",
+   "capacity": 40,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:00-23:00",
+    "tue": "07:00-23:00",
+    "wed": "07:00-23:00",
+    "thu": "07:00-23:00",
+    "fri": "07:00-20:00",
+    "sat": "10:00-20:00",
+    "sun": "12:00-23:00"
+   }
+  },
+  {
+   "id": "487ffaed-ff80-5ad6-9d70-4ff915b0587a",
+   "building_id": "df14687e-bb90-58bd-a73d-5f0f14730c57",
+   "name": "Collaboration space",
+   "room": "1st Floor",
+   "capacity": 30,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:00-22:00",
+    "tue": "07:00-22:00",
+    "wed": "07:00-22:00",
+    "thu": "07:00-22:00",
+    "fri": "07:00-18:00",
+    "sat": "closed",
+    "sun": "closed"
+   }
+  },
+  {
+   "id": "cef22bb0-10e4-551a-92b3-bfaa63fdace3",
+   "building_id": "c17bb8dd-f07f-5449-964e-06e552209648",
+   "name": "Engineering study rooms",
+   "room": "2nd Floor",
+   "capacity": 8,
+   "reservable": true,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:00-22:00",
+    "tue": "07:00-22:00",
+    "wed": "07:00-22:00",
+    "thu": "07:00-22:00",
+    "fri": "07:00-18:00",
+    "sat": "closed",
+    "sun": "closed"
+   }
+  },
+  {
+   "id": "30eb3352-0118-5f3b-845b-e1b99f735fec",
+   "building_id": "fce41963-caad-5fbd-b43c-ec8d9e66f18b",
+   "name": "Business study rooms",
+   "room": "Ground Floor",
+   "capacity": 6,
+   "reservable": true,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:00-22:00",
+    "tue": "07:00-22:00",
+    "wed": "07:00-22:00",
+    "thu": "07:00-22:00",
+    "fri": "07:00-17:00",
+    "sat": "closed",
+    "sun": "13:00-22:00"
+   }
+  },
+  {
+   "id": "7f58fc9f-9564-579a-869f-5368c578ccf3",
+   "building_id": "6fe462b5-1620-5edd-9971-0723733d7e18",
+   "name": "Law Library carrels",
+   "room": "Law Library",
+   "capacity": 50,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:00-23:00",
+    "tue": "07:00-23:00",
+    "wed": "07:00-23:00",
+    "thu": "07:00-23:00",
+    "fri": "07:00-18:00",
+    "sat": "09:00-18:00",
+    "sun": "12:00-23:00"
+   }
+  },
+  {
+   "id": "d546def9-e229-5510-b66f-49b2ac73e43c",
+   "building_id": "752e97fe-576e-500d-8924-3d66b4253a7a",
+   "name": "Math & physics study area",
+   "room": "1st Floor",
+   "capacity": 40,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "07:00-21:00",
+    "tue": "07:00-21:00",
+    "wed": "07:00-21:00",
+    "thu": "07:00-21:00",
+    "fri": "07:00-17:00",
+    "sat": "closed",
+    "sun": "closed"
+   }
+  },
+  {
+   "id": "19a34d3f-2340-5e67-b2c2-29e634b39975",
+   "building_id": "d6d8f71b-fecd-579c-86ae-074d4be56b2d",
+   "name": "Honors study lounge",
+   "room": "1st Floor",
+   "capacity": 25,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "24h",
+    "tue": "24h",
+    "wed": "24h",
+    "thu": "24h",
+    "fri": "24h",
+    "sat": "24h",
+    "sun": "24h"
+   }
+  },
+  {
+   "id": "a3c96e3e-8cde-5749-8b68-013240873871",
+   "building_id": "c9d7059b-6315-594d-9fb9-92955d96d565",
+   "name": "Tutoring & study rooms",
+   "room": "2nd Floor",
+   "capacity": 10,
+   "reservable": true,
+   "booking_url": null,
+   "hours": {
+    "mon": "08:00-21:00",
+    "tue": "08:00-21:00",
+    "wed": "08:00-21:00",
+    "thu": "08:00-21:00",
+    "fri": "08:00-17:00",
+    "sat": "closed",
+    "sun": "14:00-21:00"
+   }
+  },
+  {
+   "id": "5004d612-fc22-5ec2-ac3f-4325ee088868",
+   "building_id": "314f8ada-6c3c-5fa1-a2e5-0de01330ae3e",
+   "name": "Cross Village study lounge",
+   "room": "Building B",
+   "capacity": 20,
+   "reservable": false,
+   "booking_url": null,
+   "hours": {
+    "mon": "24h",
+    "tue": "24h",
+    "wed": "24h",
+    "thu": "24h",
+    "fri": "24h",
+    "sat": "24h",
+    "sun": "24h"
+   }
+  }
+ ]
 }

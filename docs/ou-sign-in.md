@@ -69,3 +69,9 @@ The mobile suite now includes recovery-client and recovery-screen tests for wron
 Run mobile lint/typecheck/tests and API/shared-types tests. Test the SQL migration in a development Supabase project before applying it to a shared environment. A successful mocked test or JavaScript bundle does not prove hosted email delivery or database policies are configured.
 
 Validated during implementation: 20 mobile tests, 30 API tests, and 17 shared tests passed, together with type checks, lint, and an iOS bundle export. The migration also passed isolated PostgreSQL tests for domain restrictions and access to nine tables. Local account creation, confirmation, login, and logout were manually verified.
+
+## Reporting after sign-in
+
+The report route is protected by the root authenticated navigator. The report form does not repeat the sign-in gate or display the old "Reporting needs an account" prompt to users already admitted to the app. The server still verifies the Supabase access token and report permissions. Category, title, campus pin, and normal abuse limits remain in effect. GPS permission is optional: without a campus GPS fix, the pin starts at the campus center and can be adjusted manually.
+
+For reports to save, run the Node API (`npm run api`) as well as Supabase. Set the mobile `EXPO_PUBLIC_API_BASE_URL` to the computer's Wi-Fi address and API port 3000, and keep the Supabase service credential only in the ignored `apps/api/.env`. Restart Expo when changing the mobile server URL. Login can work through Supabase even when the separate report API is not yet configured.
