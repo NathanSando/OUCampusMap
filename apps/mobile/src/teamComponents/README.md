@@ -22,7 +22,7 @@ Import a component with the `@/` alias, for example:
 import { MapDisplay } from '@/teamComponents/MapDisplay';
 ```
 
-Unit tests for each component are in the repo's root `test/` folder (for example `test/test_mapDisplay.py`).
+Team component tests are in the repo's root `test/` folder. Nathan's `test/test_authentication.py` runs the real authentication suites; see `test/README.md` for setup and commands.
 
 ## Authentication connections
 

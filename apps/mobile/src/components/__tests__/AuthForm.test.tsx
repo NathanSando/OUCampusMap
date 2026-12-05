@@ -33,6 +33,25 @@ describe('OU prototype sign-in', () => {
     await fireEvent.press(screen.getByRole('button', { name: 'Forgot app password?' }));
     expect(router.push).toHaveBeenCalledWith('/auth/reset-password');
   });
+  it('signs in a confirmed OU account and clears the app password', async () => {
+    (auth.signInWithPassword as jest.Mock).mockResolvedValue({
+      data: {
+        session: { access_token: 'test-session' },
+        user: { email: 'student@ou.edu', email_confirmed_at: '2026-12-05' },
+      },
+      error: null,
+    });
+    await render(<Authentication mode="sign-in" />);
+    await enter(' Student@OU.EDU ', 'unique-app-password');
+    await fireEvent.press(screen.getByRole('button', { name: 'Sign in' }));
+    await waitFor(() => expect(screen.getByLabelText('App password').props.value).toBe(''));
+    expect(auth.signInWithPassword).toHaveBeenCalledWith({
+      email: 'student@ou.edu',
+      password: 'unique-app-password',
+    });
+    expect(auth.signOut).not.toHaveBeenCalled();
+    expect(screen.queryByRole('alert')).toBeNull();
+  });
   it('rejects another domain without sending credentials', async () => {
     await render(<Authentication mode="sign-in" />);
     await enter('student@ou.edu.evil.com', 'unique-app-password');
