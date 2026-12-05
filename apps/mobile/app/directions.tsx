@@ -217,8 +217,8 @@ export default function DirectionsScreen() {
               </View>
               {!route.data.routed && (
                 <AppText variant="bodySm" color={colors.warning}>
-                  Estimate only — walking routes need a Mapbox token
-                  (EXPO_PUBLIC_MAPBOX_PUBLIC_TOKEN). The dashed line is not a path.
+                  Estimate only — couldn’t reach the walking-route service, so the dashed line is a
+                  straight line, not a path.
                 </AppText>
               )}
               {affected.length > 0 && (
