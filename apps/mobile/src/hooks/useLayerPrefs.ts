@@ -3,13 +3,14 @@ import { useCallback, useEffect, useState } from 'react';
 
 import { LAYER_KEYS, type LayerKey } from '@/constants/categories';
 
-const STORAGE_KEY = 'map.layers.v1';
+// v2: the default changed to buildings-only, so older saved toggles are ignored.
+const STORAGE_KEY = 'map.layers.v2';
 const DEFAULT: Record<LayerKey, boolean> = {
   buildings: true,
-  dining: true,
-  printers: true,
-  accessibility: true,
-  reports: true,
+  dining: false,
+  printers: false,
+  accessibility: false,
+  reports: false,
 };
 
 /** Layer toggles, persisted locally (design doc §9.2). */

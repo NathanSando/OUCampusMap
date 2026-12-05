@@ -7,22 +7,38 @@ export interface WalkingRoute {
   coordinates: LatLng[];
   distanceMeters: number;
   durationSeconds: number;
-  /** False when Mapbox was unavailable and we fell back to a straight-line estimate. */
+  /** False when no routing service was reachable and we fell back to a straight-line estimate. */
   routed: boolean;
 }
 
 /**
- * Walking directions via the Mapbox Directions API, called directly from the app with a
- * public, URL-restricted pk.* token (design doc §4 — do not proxy through the Node API).
+ * Walking directions. Uses the Mapbox Directions API when a public, URL-restricted pk.* token
+ * is configured (design doc §4 — called directly from the app, not proxied through the Node
+ * API). Without a token it uses the free OpenStreetMap foot-routing server (FOSSGIS OSRM), and
+ * only falls back to a straight-line estimate if that is unreachable too.
  */
 export async function getWalkingRoute(from: LatLng, to: LatLng): Promise<WalkingRoute> {
-  if (!hasMapbox) return straightLine(from, to);
-
   const coords = `${from.lng},${from.lat};${to.lng},${to.lat}`;
-  const url =
-    `https://api.mapbox.com/directions/v5/mapbox/walking/${coords}` +
-    `?geometries=geojson&overview=full&access_token=${encodeURIComponent(config.mapboxToken)}`;
+  if (hasMapbox) {
+    return fetchRoute(
+      `https://api.mapbox.com/directions/v5/mapbox/walking/${coords}` +
+        `?geometries=geojson&overview=full&access_token=${encodeURIComponent(config.mapboxToken)}`,
+    );
+  }
+  try {
+    return await fetchRoute(
+      `${OSM_FOOT_ROUTER}/${coords}?geometries=geojson&overview=full&steps=false`,
+    );
+  } catch {
+    return straightLine(from, to);
+  }
+}
 
+/** FOSSGIS's public OSRM instance with the pedestrian profile (no key; light use only). */
+const OSM_FOOT_ROUTER = 'https://routing.openstreetmap.de/routed-foot/route/v1/foot';
+
+/** Mapbox Directions and OSRM share the same `routes[0].geometry/distance/duration` shape. */
+async function fetchRoute(url: string): Promise<WalkingRoute> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Directions request failed (${res.status}).`);
   const json = await res.json();

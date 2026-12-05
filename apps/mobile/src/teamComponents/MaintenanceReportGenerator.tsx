@@ -115,7 +115,21 @@ function ReportForm() {
 
   const titleOk = title.trim().length >= 3;
   const pinOk = isWithinCampus(pin);
-  const canSubmit = !!category && titleOk && pinOk && !submit.isPending;
+  // The button stays tappable; tapping it with missing fields explains what's left instead of
+  // silently doing nothing (a greyed-out button gave no hint why it was disabled).
+  const missing = [
+    !category && 'pick a category',
+    !titleOk && 'add a title (3+ characters)',
+    !pinOk && 'move the pin onto campus',
+  ].filter((m): m is string => !!m);
+  const [triedSubmit, setTriedSubmit] = useState(false);
+
+  const onSubmit = () => {
+    setTriedSubmit(true);
+    if (missing.length === 0) submit.mutate();
+  };
+  // Alert.alert is a no-op on web, so errors are also shown inline above the button.
+  const submitError = submit.error instanceof Error ? submit.error.message : null;
 
   return (
     <KeyboardAvoidingView
@@ -228,13 +242,17 @@ function ReportForm() {
       </ScrollView>
 
       <SafeAreaView edges={['bottom']} style={styles.footer}>
-        <Button
-          label="Submit report"
-          icon="send"
-          disabled={!canSubmit}
-          loading={submit.isPending}
-          onPress={() => submit.mutate()}
-        />
+        {triedSubmit && missing.length > 0 && (
+          <AppText variant="bodySm" color={colors.error} accessibilityRole="alert">
+            {`To submit, ${missing.join(', ')}.`}
+          </AppText>
+        )}
+        {submitError && !submit.isPending && (
+          <AppText variant="bodySm" color={colors.error} accessibilityRole="alert">
+            {`Report not posted: ${submitError}`}
+          </AppText>
+        )}
+        <Button label="Submit report" icon="send" loading={submit.isPending} onPress={onSubmit} />
         <View style={styles.expiry}>
           <MaterialCommunityIcons name="timer-sand" size={16} color={colors.warning} />
           <AppText variant="bodySm" color={colors.textSecondary}>
