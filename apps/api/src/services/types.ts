@@ -32,7 +32,8 @@ export interface ReportStore {
   /** Returns null if the report doesn't exist or is no longer active. */
   castVote(reportId: string, userId: string, vote: 1 | -1): Promise<VoteResponse | null>;
   getOwner(reportId: string): Promise<{ userId: string; status: Report['status'] } | null>;
-  softDelete(reportId: string): Promise<void>;
+  /** Soft-deletes only if `userId` is the author. Returns false if no row was changed. */
+  softDelete(reportId: string, userId: string): Promise<boolean>;
   nearestBuildingId(point: LatLng, maxMeters: number): Promise<string | null>;
 }
 
