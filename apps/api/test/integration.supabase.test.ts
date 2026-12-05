@@ -32,7 +32,7 @@ describe.skipIf(!url || !serviceKey)('API against Supabase', () => {
   const users: { id: string; token: string }[] = [];
 
   async function makeUser() {
-    const email = `it-${randomUUID()}@example.test`;
+    const email = `it-${randomUUID()}@ou.edu`;
     const password = randomUUID();
     const { data, error } = await admin.auth.admin.createUser({
       email,

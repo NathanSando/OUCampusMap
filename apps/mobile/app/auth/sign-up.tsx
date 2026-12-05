@@ -1,5 +1,5 @@
-import { AuthForm } from '@/components/AuthForm';
+import { Authentication } from '@/teamComponents/Authentication';
 
 export default function SignUpScreen() {
-  return <AuthForm mode="sign-up" />;
+  return <Authentication mode="sign-up" />;
 }

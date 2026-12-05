@@ -70,7 +70,10 @@ const clients: QueryClient[] = [];
 
 function renderScreen(Screen: ComponentType) {
   const client = new QueryClient({
-    defaultOptions: { queries: { retry: false, gcTime: Infinity }, mutations: { retry: false } },
+    defaultOptions: {
+      queries: { retry: false, gcTime: Infinity },
+      mutations: { retry: false, gcTime: Infinity },
+    },
   });
   clients.push(client);
   return render(
@@ -131,9 +134,10 @@ describe('screens render', () => {
     expect(await screen.findByText(new RegExp(bizzell.name))).toBeTruthy();
   });
 
-  it('New report (accounts unavailable in demo mode)', async () => {
+  it('New report form (authentication enforced by the root route)', async () => {
     await renderScreen(NewReportScreen);
-    expect(await screen.findByText('Reporting needs an account')).toBeTruthy();
+    expect(await screen.findByLabelText('Report title (required)')).toBeTruthy();
+    expect(screen.queryByText('Reporting needs an account')).toBeNull();
   });
 
   it('Add class', async () => {
