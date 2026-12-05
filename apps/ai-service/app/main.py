@@ -29,7 +29,10 @@ def require_secret(
     settings: Settings = Depends(get_settings),
 ) -> None:
     expected = settings.ai_service_shared_secret
-    if not expected or not hmac.compare_digest(x_service_secret, expected):
+    # Compare as bytes: hmac.compare_digest raises TypeError on non-ASCII str, which would be a 500.
+    if not expected or not hmac.compare_digest(
+        x_service_secret.encode("utf-8"), expected.encode("utf-8")
+    ):
         raise HTTPException(status_code=401, detail="Invalid service secret.")
 
 
