@@ -59,6 +59,28 @@ Design mockups for the main screens. The app is being built to match these; see 
 | Testing & tooling  | Jest and Testing Library (mobile), Vitest and Supertest (API), pytest (AI service), ESLint, Prettier, Ruff, Black |
 | Repo structure     | npm workspaces monorepo (`apps/mobile`, `apps/api`, `apps/ai-service`, `packages/shared-types`)                   |
 
+## Architecture
+
+```mermaid
+flowchart LR
+  app["Mobile app<br/>React Native + Expo"]
+  db[("Supabase<br/>Postgres + PostGIS<br/>Auth · Realtime")]
+  api["Node API<br/>Express + TypeScript"]
+  ai["AI service<br/>Python + FastAPI"]
+  mapbox["Mapbox Directions"]
+  openai["OpenAI API"]
+
+  app -- "reads, sign-in, live reports" --> db
+  app -- "report writes, votes, chat" --> api
+  app -- "walking routes" --> mapbox
+  api -- "writes (service role)" --> db
+  api -- "chat, classify report" --> ai
+  ai -- "read-only retrieval" --> db
+  ai --> openai
+```
+
+The app reads campus data straight from Supabase through Row Level Security–protected views. Anything that writes or costs money (reports, votes, the assistant) goes through the Node API, which validates, rate-limits and calls the AI service. The AI service only reads. See [design doc §4](docs/design-doc.md#4-architecture) for the boundary rules.
+
 ## Documentation
 
 | Document                                                       | What's in it                                                                      |
@@ -100,6 +122,41 @@ Scan the QR code in the terminal with Expo Go (Android) or the Camera app (iOS).
 
 **Never commit `.env` files.** Service-role keys and the OpenAI key stay server-side. The mobile app only ever gets public keys.
 
+### Full stack (database + API + AI service)
+
+Needed for accounts, reports, live updates and the AI guide. Run each service in its own terminal, from the repo root unless noted.
+
+**1. Database (local Supabase in Docker).** Start Docker Desktop first.
+
+```bash
+npm run db:start   # prints the API URL, anon key, and service_role key; keep these
+npm run db:reset   # applies supabase/migrations and loads the seed data
+```
+
+**2. Node API.** Copy [`apps/api/.env.example`](apps/api/.env.example) to `apps/api/.env` and fill in `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, and any random string for `AI_SERVICE_SHARED_SECRET`.
+
+```bash
+npm run api        # check http://localhost:3000/api/health
+```
+
+**3. AI service.** Copy [`apps/ai-service/.env.example`](apps/ai-service/.env.example) to `apps/ai-service/.env` and fill in `OPENAI_API_KEY`, the same Supabase values, and the **same** shared secret you used for the API.
+
+```bash
+cd apps/ai-service
+py -3.11 -m venv .venv          # macOS/Linux: python3 -m venv .venv
+.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
+pip install -r requirements-dev.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+**4. Mobile app.** In `apps/mobile/.env`, set `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_ANON_KEY` from step 1 and `EXPO_PUBLIC_API_BASE_URL` (for example `http://192.168.1.20:3000`). Optionally set `EXPO_PUBLIC_MAPBOX_PUBLIC_TOKEN` to a public `pk.*` token; without it, directions fall back to a labelled straight-line estimate.
+
+```bash
+npm run mobile
+```
+
+> On a physical phone, use your computer's **LAN IP address** instead of `localhost` or `127.0.0.1` in the mobile `.env`.
+
 ### Common commands
 
 | Command                        | What it does                                                       |
@@ -116,6 +173,30 @@ Scan the QR code in the terminal with Expo Go (Android) or the Camera app (iOS).
 | `npm run format`               | Format everything with Prettier                                    |
 
 For the AI service, run `pytest -q && ruff check . && black --check .` inside `apps/ai-service`.
+
+### Tests
+
+| Suite                    | What it covers                                                                     | Run                                   |
+| ------------------------ | ---------------------------------------------------------------------------------- | ------------------------------------- |
+| Mobile (Jest)            | Smoke test that every screen renders; search, geo and class-schedule logic         | `npm test --workspace apps/mobile`    |
+| API (Vitest + Supertest) | Validation, expiry, rate limits and routes against in-memory fakes                 | `npm test --workspace apps/api`       |
+| API integration          | Reports, voting, deletion and expiry against a real (local) Supabase database      | see below                             |
+| AI service (pytest)      | Retrieval, grounding and classification parsing (OpenAI is mocked)                 | `pytest -q` in `apps/ai-service`      |
+| Feature tests (`test/`)  | Standard-library Python tests for pins, proximity, accessibility markers, location | `python -m unittest discover -s test` |
+
+The API integration tests are skipped unless you point them at a database. With local Supabase running (`npm run db:start && npm run db:reset`), copy the `API URL` and `service_role key` that `npx supabase status` prints:
+
+```bash
+# macOS/Linux
+SUPABASE_TEST_URL=http://127.0.0.1:54321 SUPABASE_TEST_SERVICE_ROLE_KEY=<service_role key> npm test --workspace apps/api
+```
+
+```powershell
+# Windows PowerShell
+$env:SUPABASE_TEST_URL = "http://127.0.0.1:54321"; $env:SUPABASE_TEST_SERVICE_ROLE_KEY = "<service_role key>"; npm test --workspace apps/api
+```
+
+They create and delete their own throwaway users. Never point them at a production project.
 
 ## Contributing
 

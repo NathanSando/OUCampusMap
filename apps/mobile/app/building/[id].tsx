@@ -24,6 +24,7 @@ import {
   useBuilding,
   useDining,
   usePrinters,
+  useStudySpaces,
 } from '@/hooks/useCampusData';
 
 export default function BuildingDetailScreen() {
@@ -33,6 +34,7 @@ export default function BuildingDetailScreen() {
   const printers = usePrinters();
   const dining = useDining();
   const reports = useActiveReports();
+  const study = useStudySpaces();
 
   if (building.isLoading) return <LoadingState label="Loading building…" />;
   if (building.isError) return <ErrorState onRetry={() => building.refetch()} />;
@@ -50,6 +52,7 @@ export default function BuildingDetailScreen() {
   const buildingPrinters = (printers.data ?? []).filter((p) => p.building_id === b.id);
   const buildingDining = (dining.data ?? []).filter((d) => d.building_id === b.id);
   const buildingReports = (reports.data ?? []).filter((r) => r.building_id === b.id);
+  const buildingStudy = (study.data ?? []).filter((s) => s.building_id === b.id);
 
   return (
     <SafeAreaView edges={['bottom']} style={styles.screen}>
@@ -212,7 +215,57 @@ export default function BuildingDetailScreen() {
           )}
         </Section>
 
-        {/* TODO(team): Tier 2 — study spaces section (design doc §2, T2.2). */}
+        {buildingStudy.length > 0 && (
+          <Section title="Study spaces" icon="book-open-variant" color={colors.textSecondary}>
+            {buildingStudy.map((s) => {
+              const open = getOpenState(s.hours);
+              const today = formatTodayHours(s.hours);
+              return (
+                <View key={s.id} style={styles.item}>
+                  <MaterialCommunityIcons
+                    name={s.reservable ? 'calendar-check-outline' : 'seat-outline'}
+                    size={22}
+                    color={colors.textSecondary}
+                  />
+                  <View style={{ flex: 1, gap: 2 }}>
+                    <AppText variant="labelLg">
+                      {s.name}
+                      {s.room ? ` · ${s.room}` : ''}
+                    </AppText>
+                    <AppText color={open === 'open' ? colors.success : colors.textSecondary}>
+                      {open === 'open'
+                        ? 'Open now'
+                        : open === 'closed'
+                          ? 'Closed now'
+                          : 'Hours unknown'}
+                      {today ? ` · ${today}` : ''}
+                    </AppText>
+                    <AppText variant="bodySm" color={colors.textSecondary}>
+                      {[
+                        s.capacity ? `Seats ${s.capacity}` : null,
+                        s.reservable ? 'Reservable' : 'First come, first served',
+                      ]
+                        .filter(Boolean)
+                        .join(' · ')}
+                    </AppText>
+                  </View>
+                  {s.booking_url && (
+                    <Pressable
+                      accessibilityRole="link"
+                      accessibilityLabel={`Book ${s.name}`}
+                      onPress={() => WebBrowser.openBrowserAsync(s.booking_url!)}
+                      style={styles.link}
+                    >
+                      <AppText variant="labelLg" color={colors.crimsonBright}>
+                        Book
+                      </AppText>
+                    </Pressable>
+                  )}
+                </View>
+              );
+            })}
+          </Section>
+        )}
       </ScrollView>
     </SafeAreaView>
   );

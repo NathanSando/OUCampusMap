@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { router } from 'expo-router';
-import { Alert, FlatList, StyleSheet, View } from 'react-native';
+import { Alert, FlatList, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppHeader } from '@/components/AppHeader';
@@ -8,6 +8,7 @@ import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { DemoBanner } from '@/components/DemoBanner';
 import { ReportRow } from '@/components/ReportRow';
+import { ScheduleSection } from '@/components/ScheduleSection';
 import { colors, radius, space } from '@/constants/theme';
 import { queryKeys, useActiveReports } from '@/hooks/useCampusData';
 import { api } from '@/lib/api';
@@ -30,7 +31,7 @@ export default function ProfileScreen() {
     return (
       <SafeAreaView edges={['top']} style={styles.screen}>
         <AppHeader subtitle="Profile" />
-        <View style={styles.content}>
+        <ScrollView contentContainerStyle={styles.content}>
           <DemoBanner />
           <View style={styles.card}>
             <AppText variant="headlineSm">Sign in to post reports</AppText>
@@ -50,7 +51,8 @@ export default function ProfileScreen() {
               disabled={!available}
             />
           </View>
-        </View>
+          <ScheduleSection />
+        </ScrollView>
       </SafeAreaView>
     );
   }
@@ -81,7 +83,7 @@ export default function ProfileScreen() {
                 onPress={() => supabase?.auth.signOut()}
               />
             </View>
-            {/* TODO(team): Tier 2 — class schedule and "next class" card (design doc §2, T2.1). */}
+            <ScheduleSection />
             <AppText variant="titleMd" accessibilityRole="header">
               My active reports
             </AppText>

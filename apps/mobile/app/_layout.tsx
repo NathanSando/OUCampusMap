@@ -86,6 +86,10 @@ export default function RootLayout() {
                   }}
                 />
                 <Stack.Screen
+                  name="schedule/edit"
+                  options={{ presentation: 'modal', title: 'Class', ...modalHeader }}
+                />
+                <Stack.Screen
                   name="directions"
                   options={{ title: 'Walking directions', ...modalHeader }}
                 />

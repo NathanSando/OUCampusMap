@@ -1,1 +1,193 @@
 slug,building_slug,feature_type,description,floor,lat,lng,verified_at,surveyed_by
+bizzell-memorial-library-accessible-entrance,bizzell-memorial-library,accessible_entrance,Step-free entrance on the east side of Bizzell Memorial Library.,1,35.208047,-97.445696,,placeholder
+bizzell-memorial-library-automatic-door,bizzell-memorial-library,automatic_door,Push-button automatic door at the east entrance.,1,35.208047,-97.445696,,placeholder
+bizzell-memorial-library-elevator,bizzell-memorial-library,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.208047,-97.445894,,placeholder
+bizzell-memorial-library-restroom,bizzell-memorial-library,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.208047,-97.445894,,placeholder
+evans-hall-accessible-entrance,evans-hall,accessible_entrance,Step-free entrance on the west side of Evans Hall.,1,35.208509,-97.445891,,placeholder
+evans-hall-automatic-door,evans-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.208509,-97.445891,,placeholder
+evans-hall-elevator,evans-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.208509,-97.445693,,placeholder
+evans-hall-restroom,evans-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.208509,-97.445693,,placeholder
+evans-hall-ramp,evans-hall,ramp,Concrete ramp with handrails at the east entrance.,1,35.208509,-97.445473,,placeholder
+evans-hall-braille,evans-hall,braille_signage,Braille room signs on every floor.,,35.208509,-97.445693,,placeholder
+oklahoma-memorial-union-accessible-entrance,oklahoma-memorial-union,accessible_entrance,Step-free entrance on the north side of Oklahoma Memorial Union.,1,35.209487,-97.444335,,placeholder
+oklahoma-memorial-union-automatic-door,oklahoma-memorial-union,automatic_door,Push-button automatic door at the north entrance.,1,35.209487,-97.444335,,placeholder
+oklahoma-memorial-union-elevator,oklahoma-memorial-union,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.209325,-97.444335,,placeholder
+oklahoma-memorial-union-restroom,oklahoma-memorial-union,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.209325,-97.444335,,placeholder
+oklahoma-memorial-union-ramp,oklahoma-memorial-union,ramp,Concrete ramp with handrails at the south entrance.,1,35.209145,-97.444335,,placeholder
+adams-hall-accessible-entrance,adams-hall,accessible_entrance,Step-free entrance on the south side of Adams Hall.,1,35.207791,-97.444403,,placeholder
+adams-hall-automatic-door,adams-hall,automatic_door,Push-button automatic door at the south entrance.,1,35.207791,-97.444403,,placeholder
+adams-hall-elevator,adams-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.207953,-97.444403,,placeholder
+adams-hall-restroom,adams-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.207953,-97.444403,,placeholder
+adams-hall-braille,adams-hall,braille_signage,Braille room signs on every floor.,,35.207953,-97.444403,,placeholder
+price-hall-accessible-entrance,price-hall,accessible_entrance,Step-free entrance on the west side of Price Hall.,1,35.207936,-97.443996,,placeholder
+price-hall-automatic-door,price-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.207936,-97.443996,,placeholder
+price-hall-elevator,price-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.207936,-97.443798,,placeholder
+price-hall-restroom,price-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.207936,-97.443798,,placeholder
+price-hall-ramp,price-hall,ramp,Concrete ramp with handrails at the north entrance.,1,35.208116,-97.443798,,placeholder
+buchanan-hall-accessible-entrance,buchanan-hall,accessible_entrance,Step-free entrance on the north side of Buchanan Hall.,1,35.208663,-97.444481,,placeholder
+buchanan-hall-automatic-door,buchanan-hall,automatic_door,Push-button automatic door at the north entrance.,1,35.208663,-97.444481,,placeholder
+buchanan-hall-elevator,buchanan-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.208501,-97.444481,,placeholder
+buchanan-hall-restroom,buchanan-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.208501,-97.444481,,placeholder
+carson-engineering-center-accessible-entrance,carson-engineering-center,accessible_entrance,Step-free entrance on the west side of Carson Engineering Center.,1,35.210758,-97.443003,,placeholder
+carson-engineering-center-automatic-door,carson-engineering-center,automatic_door,Push-button automatic door at the west entrance.,1,35.210758,-97.443003,,placeholder
+carson-engineering-center-elevator,carson-engineering-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210758,-97.442805,,placeholder
+carson-engineering-center-restroom,carson-engineering-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210758,-97.442805,,placeholder
+carson-engineering-center-ramp,carson-engineering-center,ramp,Concrete ramp with handrails at the north entrance.,1,35.210938,-97.442805,,placeholder
+carson-engineering-center-braille,carson-engineering-center,braille_signage,Braille room signs on every floor.,,35.210758,-97.442805,,placeholder
+catlett-music-center-accessible-entrance,catlett-music-center,accessible_entrance,Step-free entrance on the north side of Catlett Music Center.,1,35.210574,-97.448421,,placeholder
+catlett-music-center-automatic-door,catlett-music-center,automatic_door,Push-button automatic door at the north entrance.,1,35.210574,-97.448421,,placeholder
+catlett-music-center-elevator,catlett-music-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210412,-97.448421,,placeholder
+catlett-music-center-restroom,catlett-music-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210412,-97.448421,,placeholder
+catlett-music-center-braille,catlett-music-center,braille_signage,Braille room signs on every floor.,,35.210412,-97.448421,,placeholder
+chemistry-building-accessible-entrance,chemistry-building,accessible_entrance,Step-free entrance on the east side of Chemistry Building.,1,35.209402,-97.446104,,placeholder
+chemistry-building-automatic-door,chemistry-building,automatic_door,Push-button automatic door at the east entrance.,1,35.209402,-97.446104,,placeholder
+chemistry-building-elevator,chemistry-building,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.209402,-97.446302,,placeholder
+chemistry-building-restroom,chemistry-building,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.209402,-97.446302,,placeholder
+devon-energy-hall-accessible-entrance,devon-energy-hall,accessible_entrance,Step-free entrance on the east side of Devon Energy Hall.,1,35.210760,-97.441598,,placeholder
+devon-energy-hall-automatic-door,devon-energy-hall,automatic_door,Push-button automatic door at the east entrance.,1,35.210760,-97.441598,,placeholder
+devon-energy-hall-elevator,devon-energy-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210760,-97.441796,,placeholder
+devon-energy-hall-restroom,devon-energy-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210760,-97.441796,,placeholder
+devon-energy-hall-ramp,devon-energy-hall,ramp,Concrete ramp with handrails at the south entrance.,1,35.210580,-97.441796,,placeholder
+devon-energy-hall-braille,devon-energy-hall,braille_signage,Braille room signs on every floor.,,35.210760,-97.441796,,placeholder
+gallogly-hall-accessible-entrance,gallogly-hall,accessible_entrance,Step-free entrance on the west side of Gallogly Hall.,1,35.210180,-97.442469,,placeholder
+gallogly-hall-automatic-door,gallogly-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.210180,-97.442469,,placeholder
+gallogly-hall-elevator,gallogly-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210180,-97.442271,,placeholder
+gallogly-hall-restroom,gallogly-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210180,-97.442271,,placeholder
+felgar-hall-accessible-entrance,felgar-hall,accessible_entrance,Step-free entrance on the west side of Felgar Hall.,1,35.210220,-97.443201,,placeholder
+felgar-hall-automatic-door,felgar-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.210220,-97.443201,,placeholder
+felgar-hall-elevator,felgar-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210220,-97.443003,,placeholder
+felgar-hall-restroom,felgar-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210220,-97.443003,,placeholder
+sarkeys-energy-center-accessible-entrance,sarkeys-energy-center,accessible_entrance,Step-free entrance on the west side of Sarkeys Energy Center.,1,35.210401,-97.440640,,placeholder
+sarkeys-energy-center-automatic-door,sarkeys-energy-center,automatic_door,Push-button automatic door at the west entrance.,1,35.210401,-97.440640,,placeholder
+sarkeys-energy-center-elevator,sarkeys-energy-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210401,-97.440442,,placeholder
+sarkeys-energy-center-restroom,sarkeys-energy-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210401,-97.440442,,placeholder
+sarkeys-energy-center-braille,sarkeys-energy-center,braille_signage,Braille room signs on every floor.,,35.210401,-97.440442,,placeholder
+physical-sciences-center-accessible-entrance,physical-sciences-center,accessible_entrance,Step-free entrance on the east side of Physical Sciences Center.,1,35.209309,-97.447069,,placeholder
+physical-sciences-center-automatic-door,physical-sciences-center,automatic_door,Push-button automatic door at the east entrance.,1,35.209309,-97.447069,,placeholder
+physical-sciences-center-elevator,physical-sciences-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.209309,-97.447267,,placeholder
+physical-sciences-center-restroom,physical-sciences-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.209309,-97.447267,,placeholder
+physical-sciences-center-ramp,physical-sciences-center,ramp,Concrete ramp with handrails at the west entrance.,1,35.209309,-97.447487,,placeholder
+fred-jones-jr-museum-of-art-accessible-entrance,fred-jones-jr-museum-of-art,accessible_entrance,Step-free entrance on the south side of Fred Jones Jr. Museum of Art.,1,35.210556,-97.447323,,placeholder
+fred-jones-jr-museum-of-art-automatic-door,fred-jones-jr-museum-of-art,automatic_door,Push-button automatic door at the south entrance.,1,35.210556,-97.447323,,placeholder
+fred-jones-jr-museum-of-art-elevator,fred-jones-jr-museum-of-art,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210718,-97.447323,,placeholder
+fred-jones-jr-museum-of-art-restroom,fred-jones-jr-museum-of-art,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210718,-97.447323,,placeholder
+fred-jones-jr-museum-of-art-ramp,fred-jones-jr-museum-of-art,ramp,Concrete ramp with handrails at the west entrance.,1,35.210718,-97.447543,,placeholder
+fred-jones-jr-museum-of-art-braille,fred-jones-jr-museum-of-art,braille_signage,Braille room signs on every floor.,,35.210718,-97.447323,,placeholder
+jacobson-hall-accessible-entrance,jacobson-hall,accessible_entrance,Step-free entrance on the east side of Jacobson Hall.,1,35.210290,-97.444717,,placeholder
+jacobson-hall-automatic-door,jacobson-hall,automatic_door,Push-button automatic door at the east entrance.,1,35.210290,-97.444717,,placeholder
+jacobson-hall-elevator,jacobson-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.210290,-97.444915,,placeholder
+jacobson-hall-restroom,jacobson-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.210290,-97.444915,,placeholder
+goddard-health-center-accessible-entrance,goddard-health-center,accessible_entrance,Step-free entrance on the east side of Goddard Health Center.,1,35.208413,-97.448354,,placeholder
+goddard-health-center-automatic-door,goddard-health-center,automatic_door,Push-button automatic door at the east entrance.,1,35.208413,-97.448354,,placeholder
+goddard-health-center-elevator,goddard-health-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.208413,-97.448552,,placeholder
+goddard-health-center-restroom,goddard-health-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.208413,-97.448552,,placeholder
+ellison-hall-accessible-entrance,ellison-hall,accessible_entrance,Step-free entrance on the south side of Ellison Hall.,1,35.207767,-97.447387,,placeholder
+ellison-hall-automatic-door,ellison-hall,automatic_door,Push-button automatic door at the south entrance.,1,35.207767,-97.447387,,placeholder
+ellison-hall-elevator,ellison-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.207929,-97.447387,,placeholder
+ellison-hall-restroom,ellison-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.207929,-97.447387,,placeholder
+farzaneh-hall-accessible-entrance,farzaneh-hall,accessible_entrance,Step-free entrance on the west side of Farzaneh Hall.,1,35.207008,-97.447708,,placeholder
+farzaneh-hall-automatic-door,farzaneh-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.207008,-97.447708,,placeholder
+farzaneh-hall-elevator,farzaneh-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.207008,-97.447510,,placeholder
+farzaneh-hall-restroom,farzaneh-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.207008,-97.447510,,placeholder
+farzaneh-hall-ramp,farzaneh-hall,ramp,Concrete ramp with handrails at the north entrance.,1,35.207188,-97.447510,,placeholder
+nielsen-hall-accessible-entrance,nielsen-hall,accessible_entrance,Step-free entrance on the south side of Nielsen Hall.,1,35.206917,-97.446738,,placeholder
+nielsen-hall-automatic-door,nielsen-hall,automatic_door,Push-button automatic door at the south entrance.,1,35.206917,-97.446738,,placeholder
+nielsen-hall-elevator,nielsen-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.207079,-97.446738,,placeholder
+nielsen-hall-restroom,nielsen-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.207079,-97.446738,,placeholder
+kaufman-hall-accessible-entrance,kaufman-hall,accessible_entrance,Step-free entrance on the south side of Kaufman Hall.,1,35.205952,-97.446621,,placeholder
+kaufman-hall-automatic-door,kaufman-hall,automatic_door,Push-button automatic door at the south entrance.,1,35.205952,-97.446621,,placeholder
+kaufman-hall-elevator,kaufman-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.206114,-97.446621,,placeholder
+kaufman-hall-restroom,kaufman-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.206114,-97.446621,,placeholder
+kaufman-hall-ramp,kaufman-hall,ramp,Concrete ramp with handrails at the east entrance.,1,35.206114,-97.446401,,placeholder
+lin-hall-accessible-entrance,lin-hall,accessible_entrance,Step-free entrance on the south side of Lin Hall.,1,35.206487,-97.446570,,placeholder
+lin-hall-automatic-door,lin-hall,automatic_door,Push-button automatic door at the south entrance.,1,35.206487,-97.446570,,placeholder
+lin-hall-elevator,lin-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.206649,-97.446570,,placeholder
+lin-hall-restroom,lin-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.206649,-97.446570,,placeholder
+lin-hall-ramp,lin-hall,ramp,Concrete ramp with handrails at the east entrance.,1,35.206649,-97.446350,,placeholder
+collings-hall-accessible-entrance,collings-hall,accessible_entrance,Step-free entrance on the west side of Collings Hall.,1,35.205569,-97.446719,,placeholder
+collings-hall-automatic-door,collings-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.205569,-97.446719,,placeholder
+collings-hall-elevator,collings-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.205569,-97.446521,,placeholder
+collings-hall-restroom,collings-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.205569,-97.446521,,placeholder
+collings-hall-braille,collings-hall,braille_signage,Braille room signs on every floor.,,35.205569,-97.446521,,placeholder
+copeland-hall-accessible-entrance,copeland-hall,accessible_entrance,Step-free entrance on the west side of Copeland Hall.,1,35.204759,-97.446785,,placeholder
+copeland-hall-automatic-door,copeland-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.204759,-97.446785,,placeholder
+copeland-hall-elevator,copeland-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.204759,-97.446587,,placeholder
+copeland-hall-restroom,copeland-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.204759,-97.446587,,placeholder
+copeland-hall-ramp,copeland-hall,ramp,Concrete ramp with handrails at the south entrance.,1,35.204579,-97.446587,,placeholder
+dale-hall-accessible-entrance,dale-hall,accessible_entrance,Step-free entrance on the east side of Dale Hall.,1,35.204289,-97.446440,,placeholder
+dale-hall-automatic-door,dale-hall,automatic_door,Push-button automatic door at the east entrance.,1,35.204289,-97.446440,,placeholder
+dale-hall-elevator,dale-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.204289,-97.446638,,placeholder
+dale-hall-restroom,dale-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.204289,-97.446638,,placeholder
+dale-hall-tower-accessible-entrance,dale-hall-tower,accessible_entrance,Step-free entrance on the north side of Dale Hall Tower.,1,35.204443,-97.447218,,placeholder
+dale-hall-tower-automatic-door,dale-hall-tower,automatic_door,Push-button automatic door at the north entrance.,1,35.204443,-97.447218,,placeholder
+dale-hall-tower-elevator,dale-hall-tower,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.204281,-97.447218,,placeholder
+dale-hall-tower-restroom,dale-hall-tower,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.204281,-97.447218,,placeholder
+dale-hall-tower-braille,dale-hall-tower,braille_signage,Braille room signs on every floor.,,35.204281,-97.447218,,placeholder
+gould-hall-accessible-entrance,gould-hall,accessible_entrance,Step-free entrance on the south side of Gould Hall.,1,35.205272,-97.444899,,placeholder
+gould-hall-automatic-door,gould-hall,automatic_door,Push-button automatic door at the south entrance.,1,35.205272,-97.444899,,placeholder
+gould-hall-elevator,gould-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.205434,-97.444899,,placeholder
+gould-hall-restroom,gould-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.205434,-97.444899,,placeholder
+gould-hall-ramp,gould-hall,ramp,Concrete ramp with handrails at the east entrance.,1,35.205434,-97.444679,,placeholder
+gaylord-hall-accessible-entrance,gaylord-hall,accessible_entrance,Step-free entrance on the north side of Gaylord Hall.,1,35.204673,-97.444872,,placeholder
+gaylord-hall-automatic-door,gaylord-hall,automatic_door,Push-button automatic door at the north entrance.,1,35.204673,-97.444872,,placeholder
+gaylord-hall-elevator,gaylord-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.204511,-97.444872,,placeholder
+gaylord-hall-restroom,gaylord-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.204511,-97.444872,,placeholder
+george-lynn-cross-hall-accessible-entrance,george-lynn-cross-hall,accessible_entrance,Step-free entrance on the east side of George Lynn Cross Hall.,1,35.206546,-97.444849,,placeholder
+george-lynn-cross-hall-automatic-door,george-lynn-cross-hall,automatic_door,Push-button automatic door at the east entrance.,1,35.206546,-97.444849,,placeholder
+george-lynn-cross-hall-elevator,george-lynn-cross-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.206546,-97.445047,,placeholder
+george-lynn-cross-hall-restroom,george-lynn-cross-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.206546,-97.445047,,placeholder
+richards-hall-accessible-entrance,richards-hall,accessible_entrance,Step-free entrance on the north side of Richards Hall.,1,35.207226,-97.444762,,placeholder
+richards-hall-automatic-door,richards-hall,automatic_door,Push-button automatic door at the north entrance.,1,35.207226,-97.444762,,placeholder
+richards-hall-elevator,richards-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.207064,-97.444762,,placeholder
+richards-hall-restroom,richards-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.207064,-97.444762,,placeholder
+richards-hall-ramp,richards-hall,ramp,Concrete ramp with handrails at the south entrance.,1,35.206884,-97.444762,,placeholder
+wagner-hall-accessible-entrance,wagner-hall,accessible_entrance,Step-free entrance on the north side of Lissa and Cy Wagner Hall.,1,35.208555,-97.443079,,placeholder
+wagner-hall-automatic-door,wagner-hall,automatic_door,Push-button automatic door at the north entrance.,1,35.208555,-97.443079,,placeholder
+wagner-hall-elevator,wagner-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.208393,-97.443079,,placeholder
+wagner-hall-restroom,wagner-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.208393,-97.443079,,placeholder
+wagner-hall-ramp,wagner-hall,ramp,Concrete ramp with handrails at the south entrance.,1,35.208213,-97.443079,,placeholder
+wagner-hall-braille,wagner-hall,braille_signage,Braille room signs on every floor.,,35.208393,-97.443079,,placeholder
+cate-center-1-accessible-entrance,cate-center-1,accessible_entrance,Step-free entrance on the east side of Cate Center 1.,1,35.203510,-97.444918,,placeholder
+cate-center-1-automatic-door,cate-center-1,automatic_door,Push-button automatic door at the east entrance.,1,35.203510,-97.444918,,placeholder
+cate-center-1-elevator,cate-center-1,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.203510,-97.445116,,placeholder
+cate-center-1-restroom,cate-center-1,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.203510,-97.445116,,placeholder
+cate-center-1-ramp,cate-center-1,ramp,Concrete ramp with handrails at the north entrance.,1,35.203690,-97.445116,,placeholder
+cate-center-1-braille,cate-center-1,braille_signage,Braille room signs on every floor.,,35.203510,-97.445116,,placeholder
+david-l-boren-hall-accessible-entrance,david-l-boren-hall,accessible_entrance,Step-free entrance on the east side of David L. Boren Hall.,1,35.203146,-97.444670,,placeholder
+david-l-boren-hall-automatic-door,david-l-boren-hall,automatic_door,Push-button automatic door at the east entrance.,1,35.203146,-97.444670,,placeholder
+david-l-boren-hall-elevator,david-l-boren-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.203146,-97.444868,,placeholder
+david-l-boren-hall-restroom,david-l-boren-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.203146,-97.444868,,placeholder
+david-l-boren-hall-ramp,david-l-boren-hall,ramp,Concrete ramp with handrails at the west entrance.,1,35.203146,-97.445088,,placeholder
+couch-restaurants-accessible-entrance,couch-restaurants,accessible_entrance,Step-free entrance on the south side of Couch Restaurants.,1,35.200179,-97.445704,,placeholder
+couch-restaurants-automatic-door,couch-restaurants,automatic_door,Push-button automatic door at the south entrance.,1,35.200179,-97.445704,,placeholder
+couch-restaurants-elevator,couch-restaurants,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.200341,-97.445704,,placeholder
+couch-restaurants-restroom,couch-restaurants,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.200341,-97.445704,,placeholder
+sarkeys-fitness-center-accessible-entrance,sarkeys-fitness-center,accessible_entrance,Step-free entrance on the north side of Sarkeys Fitness Center.,1,35.201607,-97.442954,,placeholder
+sarkeys-fitness-center-automatic-door,sarkeys-fitness-center,automatic_door,Push-button automatic door at the north entrance.,1,35.201607,-97.442954,,placeholder
+sarkeys-fitness-center-elevator,sarkeys-fitness-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.201445,-97.442954,,placeholder
+sarkeys-fitness-center-restroom,sarkeys-fitness-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.201445,-97.442954,,placeholder
+coats-hall-accessible-entrance,coats-hall,accessible_entrance,Step-free entrance on the east side of Andrew M. Coats Hall.,1,35.195970,-97.446599,,placeholder
+coats-hall-automatic-door,coats-hall,automatic_door,Push-button automatic door at the east entrance.,1,35.195970,-97.446599,,placeholder
+coats-hall-elevator,coats-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.195970,-97.446797,,placeholder
+coats-hall-restroom,coats-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.195970,-97.446797,,placeholder
+sam-noble-museum-accessible-entrance,sam-noble-museum,accessible_entrance,Step-free entrance on the south side of Sam Noble Oklahoma Museum of Natural History.,1,35.194251,-97.449026,,placeholder
+sam-noble-museum-automatic-door,sam-noble-museum,automatic_door,Push-button automatic door at the south entrance.,1,35.194251,-97.449026,,placeholder
+sam-noble-museum-elevator,sam-noble-museum,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.194413,-97.449026,,placeholder
+sam-noble-museum-restroom,sam-noble-museum,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.194413,-97.449026,,placeholder
+sam-noble-museum-braille,sam-noble-museum,braille_signage,Braille room signs on every floor.,,35.194413,-97.449026,,placeholder
+national-weather-center-accessible-entrance,national-weather-center,accessible_entrance,Step-free entrance on the west side of National Weather Center.,1,35.181566,-97.440058,,placeholder
+national-weather-center-automatic-door,national-weather-center,automatic_door,Push-button automatic door at the west entrance.,1,35.181566,-97.440058,,placeholder
+national-weather-center-elevator,national-weather-center,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.181566,-97.439860,,placeholder
+national-weather-center-restroom,national-weather-center,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.181566,-97.439860,,placeholder
+holmberg-hall-accessible-entrance,holmberg-hall,accessible_entrance,Step-free entrance on the west side of Holmberg Hall.,1,35.209950,-97.447698,,placeholder
+holmberg-hall-automatic-door,holmberg-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.209950,-97.447698,,placeholder
+holmberg-hall-elevator,holmberg-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.209950,-97.447500,,placeholder
+holmberg-hall-restroom,holmberg-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.209950,-97.447500,,placeholder
+holmberg-hall-ramp,holmberg-hall,ramp,Concrete ramp with handrails at the east entrance.,1,35.209950,-97.447280,,placeholder
+holmberg-hall-braille,holmberg-hall,braille_signage,Braille room signs on every floor.,,35.209950,-97.447500,,placeholder
+monnet-hall-accessible-entrance,monnet-hall,accessible_entrance,Step-free entrance on the west side of Monnet Hall.,1,35.209300,-97.445698,,placeholder
+monnet-hall-automatic-door,monnet-hall,automatic_door,Push-button automatic door at the west entrance.,1,35.209300,-97.445698,,placeholder
+monnet-hall-elevator,monnet-hall,elevator,"Passenger elevator serving all public floors, inside the main lobby.",1,35.209300,-97.445500,,placeholder
+monnet-hall-restroom,monnet-hall,accessible_restroom,Single-user accessible restroom near the main lobby.,1,35.209300,-97.445500,,placeholder
+monnet-hall-ramp,monnet-hall,ramp,Concrete ramp with handrails at the north entrance.,1,35.209480,-97.445500,,placeholder
+monnet-hall-braille,monnet-hall,braille_signage,Braille room signs on every floor.,,35.209300,-97.445500,,placeholder

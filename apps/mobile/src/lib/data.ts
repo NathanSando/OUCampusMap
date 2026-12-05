@@ -4,6 +4,7 @@ import type {
   DiningLocation,
   Printer,
   Report,
+  StudySpace,
 } from '@ou-campus-map/shared-types';
 
 import { isDemoMode } from '@/constants/config';
@@ -43,6 +44,12 @@ export function fetchPrinters(): Promise<Printer[]> {
 export function fetchAccessibility(): Promise<AccessibilityFeature[]> {
   if (isDemoMode) return Promise.resolve(seed.accessibility as AccessibilityFeature[]);
   return fromView<AccessibilityFeature>('v_accessibility_features');
+}
+
+/** Tier 2 study spaces. No geography column, so this reads the table directly (public-read RLS). */
+export function fetchStudySpaces(): Promise<StudySpace[]> {
+  if (isDemoMode) return Promise.resolve(seed.studySpaces as StudySpace[]);
+  return fromView<StudySpace>('study_spaces', 'name');
 }
 
 /** Active, unexpired reports, newest first. The view applies the expiry filter. */

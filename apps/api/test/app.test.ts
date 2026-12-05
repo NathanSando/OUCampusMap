@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { createApp } from '../src/app';
 import { fakeDeps } from './fakes';
 
-// TODO(team): add integration tests against a test Supabase project (design doc §12).
+// Integration tests against a real Supabase database live in integration.supabase.test.ts.
 // These tests exercise the HTTP layer against in-memory fakes.
 
 const body = {
