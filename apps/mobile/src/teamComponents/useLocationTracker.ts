@@ -5,10 +5,10 @@ import { useCallback, useEffect, useState } from 'react';
 export type PermissionState = 'unknown' | 'granted' | 'denied';
 
 /**
- * Current position, if the user allows it. Everything degrades gracefully when denied:
+ * locationTracker: current position, if the user allows it. Everything degrades gracefully when denied:
  * the map still works; "locate me" and distances don't (design doc §9.3).
  */
-export function useUserLocation({ request = false }: { request?: boolean } = {}) {
+export function useLocationTracker({ request = false }: { request?: boolean } = {}) {
   const [permission, setPermission] = useState<PermissionState>('unknown');
   const [location, setLocation] = useState<LatLng | null>(null);
 

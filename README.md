@@ -177,6 +177,7 @@ OUCampusMap/
 │   ├── mobile/              # Expo / React Native app (iOS + Android)
 │   │   ├── app/             #   Expo Router screens: map, reports, AI guide, profile, auth
 │   │   └── src/             #   components, hooks, lib (Supabase/API/Mapbox clients), theme
+│   │       └── teamComponents/  # one file per team component (map display, AI agent, …)
 │   ├── api/                 # Node + Express + TypeScript API (report writes, voting, AI proxy)
 │   │   ├── src/             #   routes, middleware, services, Zod schemas
 │   │   └── test/            #   Vitest + Supertest

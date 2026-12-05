@@ -10,12 +10,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
-import { CampusMap } from '@/components/map/CampusMap';
+import { MapDisplay } from '@/teamComponents/MapDisplay';
 import { PlaceMarker } from '@/components/map/PlaceMarker';
 import { REPORT_CATEGORY_META } from '@/constants/categories';
 import { colors, elevation, radius, space } from '@/constants/theme';
 import { useActiveReports, useBuildings } from '@/hooks/useCampusData';
-import { useUserLocation } from '@/hooks/useUserLocation';
+import { useLocationTracker } from '@/teamComponents/useLocationTracker';
 import { formatDistance, formatDuration, isNearPath } from '@/lib/geo';
 import { getWalkingRoute } from '@/lib/mapbox';
 import { searchBuildings } from '@/lib/search';
@@ -29,7 +29,7 @@ export default function DirectionsScreen() {
     params.toLat && params.toLng ? { lat: Number(params.toLat), lng: Number(params.toLng) } : null;
 
   const mapRef = useRef<MapView>(null);
-  const { location, permission } = useUserLocation({ request: true });
+  const { location, permission } = useLocationTracker({ request: true });
   const buildings = useBuildings();
   const reports = useActiveReports();
 
@@ -75,7 +75,7 @@ export default function DirectionsScreen() {
 
   return (
     <View style={styles.screen}>
-      <CampusMap ref={mapRef} showsUserLocation={permission === 'granted'}>
+      <MapDisplay ref={mapRef} showsUserLocation={permission === 'granted'}>
         {from && fromBuilding && (
           <PlaceMarker
             id="from"
@@ -114,7 +114,7 @@ export default function DirectionsScreen() {
             title={r.title}
           />
         ))}
-      </CampusMap>
+      </MapDisplay>
 
       {/* From / To card */}
       <SafeAreaView edges={[]} style={styles.top} pointerEvents="box-none">

@@ -3,7 +3,7 @@ import { forwardRef, useCallback, type ReactNode } from 'react';
 import { Platform, StyleSheet } from 'react-native';
 import MapView, { PROVIDER_GOOGLE, type EdgePadding, type Region } from 'react-native-maps';
 
-import { darkMapStyle } from './mapStyle';
+import { darkMapStyle } from '@/components/map/mapStyle';
 
 export const INITIAL_REGION: Region = {
   latitude: CAMPUS_CENTER.lat,
@@ -28,8 +28,8 @@ interface Props {
   initialRegion?: Region;
 }
 
-/** Dark, campus-bounded map used by every map screen. */
-export const CampusMap = forwardRef<MapView, Props>(function CampusMap(
+/** mapDisplay: the dark, campus-bounded interactive map used by every map screen. */
+export const MapDisplay = forwardRef<MapView, Props>(function MapDisplay(
   { children, showsUserLocation, mapPadding, onPress, initialRegion = INITIAL_REGION },
   ref,
 ) {
