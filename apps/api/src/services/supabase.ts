@@ -39,6 +39,7 @@ export function supabaseReportStore(client: SupabaseClient): ReportStore {
         )
         .single();
       if (error) throw error;
+      if (!data) throw new Error('Report insert returned no data');
       return { ...data, lat: r.lat, lng: r.lng } as Report;
     },
 
