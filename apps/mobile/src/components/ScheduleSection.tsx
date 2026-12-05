@@ -6,7 +6,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { colors, radius, space } from '@/constants/theme';
 import { useBuildings } from '@/hooks/useCampusData';
 import { useSchedule } from '@/hooks/useSchedule';
-import { useUserLocation } from '@/hooks/useUserLocation';
+import { useLocationTracker } from '@/teamComponents/useLocationTracker';
 import { formatClockTime, formatDays } from '@/lib/schedule';
 import { AppText } from './AppText';
 import { Button } from './Button';
@@ -16,7 +16,7 @@ import { NextClassCard } from './NextClassCard';
 export function ScheduleSection() {
   const schedule = useSchedule();
   const buildings = useBuildings();
-  const { location } = useUserLocation();
+  const { location } = useLocationTracker();
   const buildingsById = useMemo(
     () => new Map((buildings.data ?? []).map((b) => [b.id, b])),
     [buildings.data],

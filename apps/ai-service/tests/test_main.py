@@ -33,6 +33,17 @@ def test_rejects_missing_or_wrong_secret(client):
     )
 
 
+def test_non_ascii_secret_is_rejected_with_401(client):
+    # Sent as bytes because the test client rejects a non-ASCII str header.
+    c, _ = client
+    res = c.post(
+        "/chat",
+        json={"message": "hi"},
+        headers={"X-Service-Secret": "café".encode("latin-1")},
+    )
+    assert res.status_code == 401
+
+
 def test_chat_returns_reply_and_places(client):
     c, llm = client
     res = c.post(

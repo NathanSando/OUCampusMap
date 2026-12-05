@@ -17,9 +17,11 @@ app/                  Expo Router routes (design doc §9.1)
   directions.tsx      Walking route
   auth/               Sign in / sign up
 src/
-  components/         UI building blocks (AppText, Button, Chip, PeekSheet, map/…)
+  teamComponents/     One file per team component (see its README): AiCampusAgent,
+                      MaintenanceReportGenerator, MapDisplay, AccessibilityFilter, useLocationTracker
+  components/         Shared UI building blocks (AppText, Button, Chip, PeekSheet, map/…)
   constants/          theme.ts (design tokens), categories.ts (colors + icons), config.ts (env)
-  hooks/              TanStack Query data hooks, location, layer prefs, Realtime
+  hooks/              TanStack Query data hooks, layer prefs, Realtime
   lib/                supabase, api (Node API), mapbox, data (reads), geo, search
   providers/          AuthProvider
   data/               seed.generated.json — bundled data for demo mode (generated; don't edit)

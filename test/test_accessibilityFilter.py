@@ -1,6 +1,6 @@
 import unittest
 
-# ---------- Marker definitions under test (self-contained) ----------
+# ---------- accessibilityFilter: marker definitions under test (self-contained) ----------
 # Copied from packages/shared-types/src/enums.ts and apps/mobile/src/constants/categories.ts.
 ACCESSIBILITY_FEATURE_TYPES = [
     "accessible_entrance",
@@ -29,7 +29,7 @@ LAYER_META = {
 }
 
 
-class TestAccessibilityMarkers(unittest.TestCase):
+class TestAccessibilityFilter(unittest.TestCase):
 
     # ---------- Correct ----------
     def test_every_feature_type_has_label_and_icon(self):

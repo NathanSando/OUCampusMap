@@ -3,9 +3,10 @@ Unit tests for the location tracker (Campus Map).
 
 Run from the repository root:
     python -m unittest discover -s test -v
+    (or, with pytest installed: pytest test/test_locationTracker.py -v)
 
 Self-contained (standard library only), like the other files in this folder. The tracker below
-mirrors apps/mobile/src/hooks/useUserLocation.ts: it holds the latest good GPS reading, starts
+mirrors apps/mobile/src/teamComponents/useLocationTracker.ts: it holds the latest good GPS reading, starts
 with none (permission not granted yet), and ignores bad readings instead of erasing the last
 known position.
 """

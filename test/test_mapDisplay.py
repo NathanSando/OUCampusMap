@@ -1,7 +1,7 @@
 import math
 import unittest
 
-# ---------- Campus proximity logic under test (self-contained) ----------
+# ---------- mapDisplay: campus proximity logic under test (self-contained) ----------
 # Mirrors apps/mobile/src/lib/geo.ts and packages/shared-types/src/campus.ts.
 MAX_CAMPUS_NODE_DISTANCE_M = 100
 WALK_METERS_PER_MIN = 80  # ~3 mph
@@ -59,7 +59,7 @@ def get_campus_node_proximity(location, nodes, max_distance_meters=MAX_CAMPUS_NO
     }
 
 
-class TestCampusProximity(unittest.TestCase):
+class TestMapDisplay(unittest.TestCase):
     """Campus location, nearest-node distance, and walking time."""
 
     gaylord = {"name": "Gaylord Hall", "lat": 35.2045, "lng": -97.4449}
