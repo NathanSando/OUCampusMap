@@ -32,27 +32,22 @@ Columns not in the database schema (`source`, `location_verified_by`, `verified_
 
 ## Where the data came from
 
-| File                         | Source                                                                                                                                                                                     | Status                                                                                                                                                                                                         |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `buildings.csv`              | OpenStreetMap building footprints inside the OU campus boundary (way 392003756), queried via Overpass on 2026-09-24. Coordinates are footprint centroids.                                  | 89 buildings. **Every location still needs a team spot-check** (design doc §11.1) — fill in `location_verified_by` as you go.                                                                                  |
-| `printers.csv`               | [OU IT WEPA page](https://itsupport.ou.edu/TDClient/30/Unified/Requests/Service/85/WEPA), checked 2026-09-24. Joined to buildings by name; kiosks are placed at their building's centroid. | 31 of 37 Norman locations. See TODOs below.                                                                                                                                                                    |
-| `dining_locations.csv`       | OpenStreetMap `amenity=restaurant/cafe/fast_food` inside the campus boundary. Hours are OSM `opening_hours`.                                                                               | **Hours and meal-plan flags must be re-verified** against OU Housing & Food before the demo — OSM may be stale (e.g. Quiznos/Baja Fresh in the Union). Set `verified_on` when confirmed.                       |
-| `accessibility_features.csv` | —                                                                                                                                                                                          | **Empty on purpose.** No public dataset exists; this needs the physical survey (design doc §11.2). Don't add unverified rows — the app shows "No accessibility information recorded yet" rather than guessing. |
-| `study_spaces.csv`           | —                                                                                                                                                                                          | Tier 2. Empty.                                                                                                                                                                                                 |
+| File                         | Source                                                                                                                                                                                                                                                                            | Status                                                                                                                                              |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `buildings.csv`              | OpenStreetMap building footprints inside the OU campus boundary (way 392003756), queried via Overpass on 2026-09-24. Coordinates are footprint centroids. Four buildings OSM doesn't name (Holmberg, Monnet, Zarrow, Cross Village) were added by hand with `source=approximate`. | 93 buildings. Pins have not been spot-checked on campus; the `approximate` ones are best guesses.                                                   |
+| `printers.csv`               | [OU IT WEPA page](https://itsupport.ou.edu/TDClient/30/Unified/Requests/Service/85/WEPA), checked 2026-09-24. Joined to buildings by name; kiosks are placed at their building's centroid.                                                                                        | 32 of 37 Norman locations.                                                                                                                          |
+| `dining_locations.csv`       | OpenStreetMap `amenity=restaurant/cafe/fast_food` inside the campus boundary. Hours are OSM `opening_hours`.                                                                                                                                                                      | Not re-verified against OU Housing & Food, so hours may be stale.                                                                                   |
+| `accessibility_features.csv` | **Placeholder data** (`surveyed_by=placeholder`), generated for 40 major buildings so the accessibility layer, building details and assistant can be demonstrated. No physical survey was done.                                                                                   | Every row has a blank `verified_at`, so the app labels each one "Not yet verified in person". Replace with surveyed rows if anyone does the survey. |
+| `study_spaces.csv`           | **Placeholder data** for Tier 2: plausible study spaces and hours in 11 buildings.                                                                                                                                                                                                | Not verified.                                                                                                                                       |
 
-## TODO(team)
+## Known gaps
 
-- [ ] **Check whether OU publishes campus GIS data** (Facilities Management / ArcGIS Online) — it
-      could replace the OSM coordinates and add footprints (design doc §11.1).
-- [ ] Spot-check every building pin on a phone, on campus.
-- [ ] Add missing buildings OSM didn't name: e.g. Holmberg Hall, Monnet Hall, Sutton Hall, Zarrow
-      Hall, Rhyne Hall, Gittinger Hall, Cross Village and Adams Center.
-- [ ] Fill in `abbreviation` from OU's class-schedule building codes. Only codes we're confident
-      about are filled in so far; a few uncertain ones are in `aliases` instead.
-- [ ] WEPA kiosks not yet mapped (no reliable coordinates yet): Airport (NC210), Disability Resource
-      Center, Research Parkway (College of Business), Cross Village B, Adams Center, Couch Practice
-      Center.
-- [ ] Place each kiosk precisely (entrance/floor), not just at the building centroid.
-- [ ] The cluster of eateries south of Couch (The Hive, Basic Knead, Credo Kitchen, …) is likely
-      Cross Village — confirm and link `building_slug` once that building exists.
-- [ ] Physical accessibility survey of the top 20–30 buildings; set `verified_at` per feature.
+The team decided not to verify data on campus, so these remain open. Pick any up if time allows.
+
+- Sutton Hall, Rhyne Hall, Gittinger Hall and Adams Center are not on the map; we couldn't place
+  them reliably.
+- WEPA kiosks not mapped: Airport (NC210), Disability Resource Center, Research Parkway (College
+  of Business), Adams Center, Couch Practice Center.
+- Kiosks sit at their building's centroid, not at the actual entrance or floor.
+- Building abbreviations are filled in only where we're fairly sure of OU's class-schedule code.
+- Accessibility features and study spaces are placeholders (see above).

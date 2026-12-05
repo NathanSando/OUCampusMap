@@ -39,6 +39,7 @@ import {
   usePrinters,
 } from '@/hooks/useCampusData';
 import { useLayerPrefs } from '@/hooks/useLayerPrefs';
+import { useSchedule } from '@/hooks/useSchedule';
 import { useUserLocation } from '@/hooks/useUserLocation';
 import {
   distanceMeters,
@@ -47,6 +48,7 @@ import {
   formatDuration,
   timeUntil,
 } from '@/lib/geo';
+import { todaysBuildingIds } from '@/lib/schedule';
 import { searchBuildings } from '@/lib/search';
 
 type Selection =
@@ -71,6 +73,9 @@ export default function MapScreen() {
   const printers = usePrinters();
   const accessibility = useAccessibility();
   const reports = useActiveReports();
+  const schedule = useSchedule();
+  // Buildings with one of the user's classes today stand out on the map (T2.1).
+  const classBuildings = useMemo(() => todaysBuildingIds(schedule.entries), [schedule.entries]);
 
   const [selection, setSelection] = useState<Selection | null>(null);
   const [query, setQuery] = useState('');
@@ -148,13 +153,14 @@ export default function MapScreen() {
         {layers.buildings &&
           buildings.data?.map((b) => (
             <PlaceMarker
-              key={b.id}
+              // Markers freeze their bitmap (tracksViewChanges=false), so remount on highlight.
+              key={classBuildings.has(b.id) ? `${b.id}:class` : b.id}
               id={b.id}
               lat={b.lat}
               lng={b.lng}
               compact
-              color={LAYER_META.buildings.color}
-              title={b.name}
+              color={classBuildings.has(b.id) ? colors.crimsonBright : LAYER_META.buildings.color}
+              title={classBuildings.has(b.id) ? `${b.name}, you have class here today` : b.name}
               selected={selection?.type === 'building' && selection.item.id === b.id}
               onPress={() => select({ type: 'building', item: b })}
             />

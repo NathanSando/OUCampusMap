@@ -91,3 +91,19 @@ export interface Profile {
 }
 
 export type PlaceType = 'building' | 'dining' | 'printer' | 'accessibility' | 'report';
+
+/** Tier 2: one recurring class meeting (design doc §2, T2.1). Times are 24h "HH:MM". */
+export interface ScheduleEntry {
+  id: string;
+  course_code: string;
+  course_title: string | null;
+  building_id: string | null;
+  room: string | null;
+  /** 0 = Sunday … 6 = Saturday, matching Date.getDay(). */
+  days_of_week: number[];
+  start_time: string;
+  end_time: string;
+  term: string | null;
+}
+
+export type ScheduleEntryInput = Omit<ScheduleEntry, 'id'>;
