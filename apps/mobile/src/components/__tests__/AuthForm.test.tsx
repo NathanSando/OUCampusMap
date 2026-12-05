@@ -1,8 +1,9 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
-import { AuthForm } from '../AuthForm';
+import { Authentication } from '@/teamComponents/Authentication';
+import { router } from 'expo-router';
 import { supabase } from '@/lib/supabase';
 
-jest.mock('expo-router', () => ({ router: { replace: jest.fn() } }));
+jest.mock('expo-router', () => ({ router: { replace: jest.fn(), push: jest.fn() } }));
 jest.mock('../AppHeader', () => ({ Logo: () => null }));
 jest.mock('@/lib/supabase', () => ({
   supabase: {
@@ -23,19 +24,24 @@ async function enter(email: string, password: string) {
 
 describe('OU prototype sign-in', () => {
   it('labels the prototype and has no guest bypass', async () => {
-    await render(<AuthForm mode="sign-in" />);
+    await render(<Authentication mode="sign-in" />);
     expect(screen.getByText(/Not official OU sign-in/)).toBeTruthy();
     expect(screen.queryByText('Continue browsing as a guest')).toBeNull();
   });
+  it('connects the sign-in component to the recovery route', async () => {
+    await render(<Authentication mode="sign-in" />);
+    await fireEvent.press(screen.getByRole('button', { name: 'Forgot app password?' }));
+    expect(router.push).toHaveBeenCalledWith('/auth/reset-password');
+  });
   it('rejects another domain without sending credentials', async () => {
-    await render(<AuthForm mode="sign-in" />);
+    await render(<Authentication mode="sign-in" />);
     await enter('student@ou.edu.evil.com', 'unique-app-password');
     await fireEvent.press(screen.getByRole('button', { name: 'Sign in' }));
     expect(screen.getByText('Use your @ou.edu email address.')).toBeTruthy();
     expect(auth.signInWithPassword).not.toHaveBeenCalled();
   });
   it('requires a longer password for new accounts', async () => {
-    await render(<AuthForm mode="sign-up" />);
+    await render(<Authentication mode="sign-up" />);
     await enter('student@ou.edu', 'short');
     await fireEvent.press(screen.getByRole('button', { name: 'Create account' }));
     expect(auth.signUp).not.toHaveBeenCalled();
@@ -43,7 +49,7 @@ describe('OU prototype sign-in', () => {
   });
   it('requests email confirmation without granting access', async () => {
     (auth.signUp as jest.Mock).mockResolvedValue({ data: { session: null }, error: null });
-    await render(<AuthForm mode="sign-up" />);
+    await render(<Authentication mode="sign-up" />);
     await enter(' Student@OU.EDU ', 'unique-app-password');
     await fireEvent.press(screen.getByRole('button', { name: 'Create account' }));
     await waitFor(() => expect(screen.getByText(/Check your OU email/)).toBeTruthy());
@@ -58,7 +64,7 @@ describe('OU prototype sign-in', () => {
       data: { session: {}, user: { email: 'student@ou.edu' } },
       error: null,
     });
-    await render(<AuthForm mode="sign-in" />);
+    await render(<Authentication mode="sign-in" />);
     await enter('student@ou.edu', 'unique-app-password');
     await fireEvent.press(screen.getByRole('button', { name: 'Sign in' }));
     await waitFor(() => expect(auth.signOut).toHaveBeenCalledWith({ scope: 'local' }));
@@ -66,7 +72,7 @@ describe('OU prototype sign-in', () => {
   });
   it('recovers from network failure with a readable error', async () => {
     (auth.signInWithPassword as jest.Mock).mockRejectedValue(new Error('network'));
-    await render(<AuthForm mode="sign-in" />);
+    await render(<Authentication mode="sign-in" />);
     await enter('student@ou.edu', 'unique-app-password');
     await fireEvent.press(screen.getByRole('button', { name: 'Sign in' }));
     expect(

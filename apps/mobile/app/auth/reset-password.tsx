@@ -1,4 +1,5 @@
-import { PasswordResetForm } from '@/components/PasswordResetForm';
+import { Authentication } from '@/teamComponents/Authentication';
+
 export default function ResetPasswordScreen() {
-  return <PasswordResetForm />;
+  return <Authentication mode="reset-password" />;
 }

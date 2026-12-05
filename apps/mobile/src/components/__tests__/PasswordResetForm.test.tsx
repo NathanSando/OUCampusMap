@@ -1,5 +1,5 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
-import { PasswordResetForm } from '../PasswordResetForm';
+import { Authentication } from '@/teamComponents/Authentication';
 import { createPasswordRecovery } from '@/lib/passwordRecovery';
 jest.mock('expo-router', () => ({ router: { replace: jest.fn() } }));
 jest.mock('@/lib/passwordRecovery', () => ({ createPasswordRecovery: jest.fn() }));
@@ -26,14 +26,14 @@ async function verifyCode() {
   await screen.findByLabelText('New app password');
 }
 it('does not reveal account existence or show the password form before verification', async () => {
-  await render(<PasswordResetForm />);
+  await render(<Authentication mode="reset-password" />);
   await requestCode();
   expect(screen.getByText(/If an account exists/)).toBeTruthy();
   expect(screen.queryByLabelText('New app password')).toBeNull();
 });
 it('keeps invalid codes on the code screen', async () => {
   recovery.verifyCode.mockRejectedValue(new Error('The code is invalid or expired.'));
-  await render(<PasswordResetForm />);
+  await render(<Authentication mode="reset-password" />);
   await requestCode();
   await fireEvent.changeText(screen.getByLabelText('Recovery code'), '000000');
   await fireEvent.press(screen.getByRole('button', { name: 'Verify code' }));
@@ -42,7 +42,7 @@ it('keeps invalid codes on the code screen', async () => {
   expect(recovery.changePassword).not.toHaveBeenCalled();
 });
 it('rejects mismatched passwords without updating the account', async () => {
-  await render(<PasswordResetForm />);
+  await render(<Authentication mode="reset-password" />);
   await verifyCode();
   await fireEvent.changeText(screen.getByLabelText('New app password'), 'a-new-app-password');
   await fireEvent.changeText(
@@ -54,7 +54,7 @@ it('rejects mismatched passwords without updating the account', async () => {
   expect(recovery.changePassword).not.toHaveBeenCalled();
 });
 it('completes recovery and asks the user to sign in again', async () => {
-  await render(<PasswordResetForm />);
+  await render(<Authentication mode="reset-password" />);
   await verifyCode();
   await fireEvent.changeText(screen.getByLabelText('New app password'), 'a-new-app-password');
   await fireEvent.changeText(
@@ -69,13 +69,13 @@ it('completes recovery and asks the user to sign in again', async () => {
 });
 it('handles unavailable Supabase without allowing recovery', async () => {
   (createPasswordRecovery as jest.Mock).mockReturnValue(null);
-  await render(<PasswordResetForm />);
+  await render(<Authentication mode="reset-password" />);
   expect(screen.getByText(/Password recovery is unavailable/)).toBeTruthy();
   await fireEvent.press(screen.getByRole('button', { name: 'Send recovery code' }));
   expect(recovery.sendCode).not.toHaveBeenCalled();
 });
 it('cleans up recovery when leaving the screen', async () => {
-  const view = await render(<PasswordResetForm />);
+  const view = await render(<Authentication mode="reset-password" />);
   await view.unmount();
   await waitFor(() => expect(recovery.dispose).toHaveBeenCalled());
 });

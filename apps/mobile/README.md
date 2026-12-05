@@ -18,7 +18,7 @@ app/                  Expo Router routes (design doc §9.1)
   auth/               Sign in / sign up
 src/
   teamComponents/     One file per team component (see its README): AiCampusAgent,
-                      MaintenanceReportGenerator, MapDisplay, AccessibilityFilter, useLocationTracker
+                      MaintenanceReportGenerator, MapDisplay, AccessibilityFilter, useLocationTracker, Authentication
   components/         Shared UI building blocks (AppText, Button, Chip, PeekSheet, map/…)
   constants/          theme.ts (design tokens), categories.ts (colors + icons), config.ts (env)
   hooks/              TanStack Query data hooks, layer prefs, Realtime
